@@ -59,6 +59,12 @@
    "at": "2026-11-25",
    "by": "Claude",
    "note": "application received email from the employer recruitment system"
+  },
+  {
+   "kind": "rejected",
+   "at": "2026-11-28",
+   "by": "Claude",
+   "note": "outcome email: not progressing to the next stage; application kept on file"
   }
  ],
  "verify_before_submit": [
