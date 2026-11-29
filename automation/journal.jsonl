@@ -438,3 +438,6 @@
 {"run_id": "20261127T214129Z", "at": "2026-11-27T21:41:46.000Z", "stage": "end", "queue_open": 8, "applied": 0, "seek_submitted": 0, "emails_sent": 0, "portal_submitted": 0, "expired_unsubmitted": 0, "replies": 0, "interviews": 0, "new_adverts_screened": 0, "queued": 0, "rejected": 0, "ask_owner": 4, "nothing_new": true}
 {"run_id": "20261128T214121Z", "at": "2026-11-28T21:41:21.000Z", "stage": "start"}
 {"run_id": "20261128T214121Z", "at": "2026-11-28T21:41:36.000Z", "stage": "end", "queue_open": 8, "applied": 0, "seek_submitted": 0, "emails_sent": 0, "portal_submitted": 0, "expired_unsubmitted": 0, "replies": 1, "interviews": 0, "new_adverts_screened": 0, "queued": 0, "rejected": 0, "ask_owner": 4, "nothing_new": true}
+{"run_id": "20261126T013217Z", "at": "2026-11-26T01:32:17.000Z", "stage": "start"}
+{"run_id": "20261128T213408Z", "at": "2026-11-28T21:34:08.000Z", "stage": "start"}
+{"run_id": "20261129T012756Z", "at": "2026-11-29T01:27:56.000Z", "stage": "start"}
