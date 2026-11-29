@@ -20,11 +20,11 @@ from common import CONFIG, FACTS  # noqa: E402
 
 HEADINGS = {
     'drafter': ['Profile', 'Design and drafting', 'Work history', 'Coursework methods and portfolio drawings', 'Additional experience', 'Education',
-                'Eligibility and licences'],
+                'Eligibility and licences', 'Referees'],
     'technician': ['Profile', 'Site inspection and quality-check experience',
                    'Standards and methods used in Advanced Diploma coursework', 'Tickets, licence and site readiness',
-                   'Other work history', 'Education', 'Eligibility and licences'],
-    'engineer': ['Profile', 'Site experience', 'Other work history', 'Education', 'Eligibility and licences'],
+                   'Other work history', 'Education', 'Eligibility and licences', 'Referees'],
+    'engineer': ['Profile', 'Site experience', 'Other work history', 'Education', 'Eligibility and licences', 'Referees'],
 }
 # Order of the roles on the page. Every variant's work-history section starts with the current job.
 ROLES = {
@@ -187,7 +187,8 @@ class ContentTests(unittest.TestCase):
             self.assertEqual([t for k, t, _ in lines if k == 'h'], HEADINGS[lane], lane)
             self.assertEqual([t for k, t, _ in lines if k == 'label'],
                              ['Drawings in the online portfolio'] if lane == 'drafter' else [], lane)
-            self.assertEqual(lines[-1][1], 'Referees available on request.')
+            refs = [f"{r['name']}, {r['title']} | {r['phone']}" for r in FACTS['references']]
+            self.assertEqual([t for _, t, _ in lines[-len(refs) - 1:]], ['Referees'] + refs, lane)
 
     def test_profile_is_50_to_65_words(self):
         for lane, lines in BUILT.items():
@@ -219,7 +220,8 @@ class ContentTests(unittest.TestCase):
             texts = [t for _, t, _ in lines]
             self.assertEqual(texts[texts.index('Profile') + 1], PROFILES[lane], lane)
             written = [t for k, t, paths in lines if k in ('p', 'li') and len(paths) > 1]
-            self.assertEqual(written, [PROFILES[lane], 'Will relocate anywhere in Australia'], lane)
+            refs = [f"{r['name']}, {r['title']} | {r['phone']}" for r in FACTS['references']]
+            self.assertEqual(written, [PROFILES[lane], 'Will relocate anywhere in Australia'] + refs, lane)
         self.assertEqual(resume.seek(earlier())['Personal summary'],
                          [SUMMARY.format(licence="current Victorian driver's licence")])
         self.assertEqual(resume.seek(later())['Personal summary'],
@@ -231,7 +233,7 @@ class ContentTests(unittest.TestCase):
             self.assertEqual(lines[lines.index(police) + 1], ('li', FACTS['eligibility']['wwcc'], ('eligibility.wwcc',)))
         for lane in resume.LANES:
             self.assertIn('\nCurrent National Police Certificate\n', text_of(resume.build(lane, earlier())), lane)
-            text = text_of(resume.build(lane, later()))
+            text = text_of(resume.build(lane, later())).split('\nReferees\n')[0]   # a referee's title is the owner's words
             self.assertIn('\nAFP National Police Check certificate issued in March 2026\n', text, lane)
             self.assertIn("Full Victorian driver's licence and own reliable transport", text, lane)
             for gone in ['current', 'Current', 'not issued', 'willing to obtain', '1 April', 'Holds']:

@@ -348,7 +348,11 @@ def build(lane, facts=FACTS):
         course(out, path)
     out.head('Eligibility and licences')
     eligibility(out, 'work_rights', *(held[:2] if lane == 'technician' else held + ready))
-    out.say('p', 'Referees ' + out.get('references').lower(), 'references')
+    out.head('Referees')
+    for i in range(len(out.facts['references'])):
+        ref = f'references.{i}'
+        out.say('p', f"{out.get(ref + '.name')}, {out.get(ref + '.title')} | {out.get(ref + '.phone')}",
+                ref + '.name', ref + '.title', ref + '.phone')
     return verify(out)
 
 

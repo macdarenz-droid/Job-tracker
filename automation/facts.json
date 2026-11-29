@@ -152,7 +152,7 @@
   "Bachelor degree completed 2019; Advanced Diploma completed February 2026",
   "Work rights are time-limited (Subclass 485 until December 2027); do not claim permanent residency or citizenship",
   "Did not use SIDRA, OpenRoads or Excel modelling",
-  "Referees are given on request only; never name them",
+  "Referees are named only in the Referees section of the resume; never name them in a letter, email or form answer",
   "Has not used Microsoft Project, survey instruments (Total Station, GNSS), Pryda software, GIS software or Main Roads WA standards on a job",
   "Has not worked on water, sewer or wastewater projects; site work was a building renovation and subdivision finishing works",
   "Has not worked on substation, transmission, solar or other renewable energy projects",
@@ -166,12 +166,23 @@
   "residency or migration goals",
   "skills assessments or visa plans beyond the work-rights line",
   "sponsorship, even 'no sponsorship needed', unless the employer asks (then only the answers in answers -> future_visa_sponsorship and sponsorship_free_text)",
-  "referee names or numbers",
+  "referee names or numbers, outside the Referees section of the resume",
   "assessor or classmate names",
   "school IDs",
   "what he lacks (see honest_limits_rule)"
  ],
- "references": "Available on request.",
+ "references": [
+  {
+   "name": "Naman",
+   "title": "Teacher, Advanced Diploma of Civil Construction Design, Albright Institute of Business and Language",
+   "phone": "+61 450 786 585"
+  },
+  {
+   "name": "Milan",
+   "title": "Manager, BP service station / current workplace",
+   "phone": "0447 720 015"
+  }
+ ],
  "honest_limits_rule": "These limits stop false claims. They are NOT text for applications: never volunteer a limit in an email, letter or free-text answer. If an advert makes something he lacks mandatory, do not apply. Otherwise say what he has done and answer direct questions truthfully.",
  "answers": {
   "_about": "Standing answers for application forms, approved by the owner on 13 Nov 2026. A submitter gives only an answer that is written here or follows directly from another part of this file. A mandatory question with no answer here: do not submit that application; report the exact question and its options so the owner can answer once.",
