@@ -446,3 +446,4 @@
 {"run_id": "20261129T214126Z", "at": "2026-11-29T21:42:02.000Z", "stage": "end", "queue_open": 7, "applied": 0, "seek_submitted": 0, "emails_sent": 0, "portal_submitted": 0, "expired_unsubmitted": 0, "replies": 0, "interviews": 0, "new_adverts_screened": 0, "queued": 0, "rejected": 0, "ask_owner": 4, "nothing_new": true}
 {"run_id": "20261129T212527Z", "at": "2026-11-29T21:25:27.000Z", "stage": "start"}
 {"run_id": "20261130T012547Z", "at": "2026-11-30T01:25:47.000Z", "stage": "start"}
+{"run_id": "20261130T063453Z", "at": "2026-11-30T06:34:53.000Z", "stage": "start"}

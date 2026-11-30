@@ -41,12 +41,20 @@
  ],
  "status": "OPEN",
  "ask_owner": "",
- "attempts": [],
+ "attempts": [
+  {
+   "at": "2026-11-30T06:39:01Z",
+   "by": "Grok",
+   "result": "started",
+   "note": "",
+   "run": "20261130T063453Z"
+  }
+ ],
  "receipt": {},
  "created_by": "Grok",
  "created_at": "2026-11-17T21:37:36Z",
  "source_run": "20261117T212822Z",
- "notes": "Advert asks 1-2 years in demolition, excavation, civil construction or related and says recent graduates strongly encouraged; he has about 11 months site experience (Philippines). Demolition works, Sydney Metro.",
+ "notes": "Advert asks 1-2 years in demolition, excavation, civil construction or related and says recent graduates strongly encouraged; he has about 11 months site experience (Philippines). Demolition works, Sydney Metro.\nEarlier application at this employer, for another role or outside the repeat block: prior_outreach.json (Site Engineer, 2026-07-27).",
  "advert_pay": "Competitive Salary & Weekly Pay!",
  "verify_before_submit": [
   "Confirm advert still open"
