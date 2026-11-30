@@ -1,0 +1,58 @@
+{
+ "id": "seek-96127908",
+ "lane": "drafter",
+ "route": "SEEK",
+ "application_type": "ADVERTISED_VACANCY",
+ "company": "Harrison Friedmann and Associates Pty. Ltd.",
+ "role": "Civil Engineering Draftsperson",
+ "location": "Carlton, Sydney NSW",
+ "url": "https://www.seek.com.au/job/96127908",
+ "seek_id": "96127908",
+ "listed_at": "2026-11-25",
+ "closes_at": "2026-12-26",
+ "closes_source": "listing_expiry",
+ "fit": 75,
+ "sponsorship_signal": "",
+ "regional": false,
+ "resume_variant": "drafter",
+ "relocation_line": "I will relocate to Sydney for this role and can start three weeks after an offer.",
+ "cover_letter_text": "Hi,\n\nMy name's Marc. I graduated in February 2026 with an Advanced Diploma of Civil Construction Design, and I also hold a Bachelor of Science in Civil Engineering. I'd like to start as a civil engineering draftsperson with your survey and land development team in Carlton.\n\nIn the diploma I prepared drawings in AutoCAD and Civil 3D for roads, earthworks and stormwater drainage, and I studied Australian Standards as part of that work. On site in the Philippines I reviewed drawings and checked the work against the plans.\n\nI will relocate to Sydney for this role and can start three weeks after an offer. I have full working rights in Australia (Subclass 485 visa). Happy to chat any time.\n\nKind regards,\nMarc Darenz Masarate",
+ "email": {
+  "to": "",
+  "subject": "",
+  "body": "",
+  "evidence_url": ""
+ },
+ "questions": [
+  {
+   "question": "How many years' experience do you have as a civil drafter?",
+   "options": [],
+   "answer": "No paid drafting role. Prepared and reviewed drawings in AutoCAD and Civil 3D in the Advanced Diploma of Civil Construction Design (February 2024 to February 2026).",
+   "basis": "answers.years_of_experience.drafter, draftsperson, designer, CAD",
+   "status": "answered"
+  },
+  {
+   "question": "Have you completed a qualification in civil engineering?",
+   "options": [],
+   "answer": "Yes: Bachelor of Science in Civil Engineering (2019)",
+   "basis": "answers.qualification_questions.civil engineering",
+   "status": "answered"
+  }
+ ],
+ "status": "ASK_OWNER",
+ "ask_owner": "The advert lists a Class C NSW driver's licence as a qualification, and this is an office role in Carlton, Sydney. You hold a full Victorian licence. Apply anyway?",
+ "attempts": [],
+ "receipt": {},
+ "created_by": "Grok",
+ "created_at": "2026-11-30T21:42:38Z",
+ "source_run": "20261130T213331Z",
+ "notes": "Full-time civil draftsperson at a small survey and land development firm in Carlton, Sydney. Qualifies: diploma of civil construction design or engineering degree, White Card, AutoCAD. Water and sewer drafting experience is preferred, not essential. Class C NSW licence is listed under qualifications with no preferred wording; no standing NSW licence answer is on record (a Victorian licence was accepted by the owner for a Queensland licence advert). Office role outside Melbourne, so queued for the owner. Fit 75 (50 + 15 duty + 10 lane 1).",
+ "advert_pay": "$80,000 - $90,000 per year",
+ "verify_before_submit": [
+  "Confirm the advert is still open and still full-time in Carlton, Sydney",
+  "Do not claim a NSW Class C licence; he holds a full Victorian licence only, and this is waiting on the owner",
+  "Do not claim paid drafting experience or water, sewer or wastewater project work (preferred in the advert, not essential)",
+  "WorkCover Site Induction Training Card: treat as the White Card (held); if the form means a different card, stop and report",
+  "Office role outside the Melbourne area: only submit if the owner has said to apply"
+ ]
+}

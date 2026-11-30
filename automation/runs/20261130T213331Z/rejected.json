@@ -1,0 +1,62 @@
+[
+  {
+    "seek_id": "96085688",
+    "company": "ProGlazed Windows & Doors",
+    "role": "Graduate Estimator – Commercial Windows & Doors",
+    "location": "Keilor East, Melbourne VIC",
+    "open": true,
+    "work_type": "Full time",
+    "decision": "REJECT",
+    "reason": "Estimator is an excluded occupation (config lanes)."
+  },
+  {
+    "seek_id": "95983173",
+    "company": "ICRS Pty Lyd (Premier Pallet Racking)",
+    "role": "Junior Drafter/Designer - Autocad",
+    "location": "Mount Waverley, Melbourne VIC",
+    "open": true,
+    "work_type": "Full time",
+    "decision": "REJECT",
+    "reason": "Not in lane: pallet racking sales and installation drawings, not civil drafting."
+  },
+  {
+    "seek_id": "95683198",
+    "company": "ATCO Structures & Logistics Pty Ltd",
+    "role": "Junior Structural Detailer – Modular Construction",
+    "location": "Luscombe, Gold Coast QLD",
+    "open": true,
+    "work_type": "Full time",
+    "decision": "REJECT",
+    "reason": "Not in lane: structural steel shop and fabrication detailing (steel shop detailing is excluded)."
+  },
+  {
+    "seek_id": "96110340",
+    "company": "PKL Recruitment",
+    "role": "Junior Engineer - Remedial Construction",
+    "location": "Melbourne VIC",
+    "open": true,
+    "work_type": "Full time",
+    "decision": "REJECT",
+    "reason": "Recruiter-listed junior engineer role with no named employer; the engineer lane excludes agency ads unless the advert is for a graduate or cadet."
+  },
+  {
+    "seek_id": "95931460",
+    "company": "Hays | Manufacturing  & Operations",
+    "role": "Junior Estimator (Graduate Opportunity)",
+    "location": "Kilmore, Bendigo, Goldfields & Macedon Ranges VIC",
+    "open": true,
+    "work_type": "Full time",
+    "decision": "REJECT",
+    "reason": "Estimator is an excluded occupation (config lanes)."
+  },
+  {
+    "seek_id": "96137737",
+    "company": "IQ Fire",
+    "role": "Trainee Fire Protection Draftsperson",
+    "location": "Keysborough, Melbourne VIC",
+    "open": true,
+    "work_type": "Full time",
+    "decision": "REJECT",
+    "reason": "Not in lane: fire sprinkler drafting, not civil drafting."
+  }
+]
