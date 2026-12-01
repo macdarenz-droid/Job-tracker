@@ -24,14 +24,21 @@
   "evidence_url": ""
  },
  "questions": [],
- "status": "OPEN",
- "ask_owner": "",
+ "status": "ASK_OWNER",
+ "ask_owner": "Indeed blocked the advert with a bot check and a sign-in page; the only apply routes found (Indeed, SimplyHired, Glassdoor Easy Apply) all go through Indeed. Sign in to Indeed on the box browser, or skip?",
  "attempts": [
   {
    "at": "2026-12-01T01:31:06Z",
    "by": "Grok",
    "result": "started",
    "note": "",
+   "run": "20261201T012917Z"
+  },
+  {
+   "at": "2026-12-01T01:33:43Z",
+   "by": "Grok",
+   "result": "asked_owner",
+   "note": "Indeed blocked the advert with a bot check and a sign-in page; the only apply routes found (Indeed, SimplyHired, Glassdoor Easy Apply) all go through Indeed. Sign in to Indeed on the box browser, or skip?",
    "run": "20261201T012917Z"
   }
  ],
