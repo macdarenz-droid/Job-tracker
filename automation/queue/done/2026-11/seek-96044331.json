@@ -75,6 +75,14 @@
  "source_run": "20261123T212900Z",
  "notes": "Full-time civil design drafting in Civil 3D. Previous consultancy experience is listed as ideal, not a stated year minimum. Fit 75 (50 + 15 duty + 10 lane 1).",
  "advert_pay": "$80,000 per year",
+ "outcomes": [
+  {
+   "kind": "rejected",
+   "at": "2026-12-03",
+   "by": "Grok",
+   "note": "SEEK update: application unlikely to progress further"
+  }
+ ],
  "verify_before_submit": [
   "Confirm advert still open"
  ]
