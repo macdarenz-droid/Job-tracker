@@ -1,0 +1,42 @@
+{
+  "lane": "engineer",
+  "route": "SEEK",
+  "company": "Roadside Safety Solutions",
+  "role": "Graduate Civil Engineer – Estimating",
+  "url": "https://www.seek.com.au/job/96127161",
+  "seek_id": "96127161",
+  "location": "Knoxfield, Melbourne VIC",
+  "advert_pay": "$65,000 – $70,000 per year",
+  "resume_variant": "engineer",
+  "application_type": "ADVERTISED_VACANCY",
+  "sponsorship_signal": "",
+  "source_run": "20261202T212616Z",
+  "ask_owner": "Advert asks for a recently completed civil engineering degree. Bachelor is 2019; Advanced Diploma finished Feb 2026. Apply or skip?",
+  "notes": "Knoxfield Melbourne. Estimating, tendering and site visits; no estimating experience required. No close date or visa policy on the advert. Found via Dot on 2 Dec. SEEK showed posted 7d ago as at 3 Dec.",
+  "questions": [
+    {
+      "question": "Which of the following statements best describes your right to work in Australia?",
+      "options": [
+        "I'm an Australian citizen",
+        "I'm a permanent resident and/or NZ citizen",
+        "I have a family/partner visa with no restrictions",
+        "I have a graduate temporary work visa",
+        "I have a holiday temporary work visa",
+        "I have a temporary visa with restrictions on work location (e.g. skilled regional visa 491)",
+        "I have a temporary protection or safe haven enterprise work visa",
+        "I have a temporary visa with no restrictions (e.g. doctoral student)",
+        "I have a temporary visa with restrictions on work hours (e.g. student visa, retirement visa)",
+        "I have a temporary visa with restrictions on industry (e.g. temporary activity visa 408)",
+        "I require sponsorship to work for a new employer (e.g. 482, 457)"
+      ]
+    },
+    {
+      "question": "Have you completed a qualification in civil engineering?"
+    }
+  ],
+  "verify_before_submit": [
+    "Confirm the advert is still open and still uses SEEK apply.",
+    "Confirm the recently completed degree wording is still on the advert.",
+    "Check Gmail for any existing receipt before submitting."
+  ]
+}
