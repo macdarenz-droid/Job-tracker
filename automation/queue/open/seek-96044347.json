@@ -24,8 +24,8 @@
   "evidence_url": ""
  },
  "questions": [],
- "status": "ASK_OWNER",
- "ask_owner": "This is an office Designer, Traffic & Transport role in Brisbane. Apply anyway?",
+ "status": "OPEN",
+ "ask_owner": "",
  "attempts": [
   {
    "at": "2026-12-02T01:33:19Z",
@@ -33,6 +33,13 @@
    "result": "asked_owner",
    "note": "This is an office Designer, Traffic & Transport role in Brisbane. Apply anyway?",
    "run": "20261202T013143Z"
+  },
+  {
+   "at": "2026-12-02T23:35:15Z",
+   "by": "Grok",
+   "result": "reopened",
+   "note": "owner: apply, given 3 Dec 2026, new standing rule (no yes/no before submitting); advert checked live 3 Dec (question was: This is an office Designer, Traffic & Transport role in Brisbane. Apply anyway?)",
+   "run": "20261202T233513Z"
   }
  ],
  "receipt": {},

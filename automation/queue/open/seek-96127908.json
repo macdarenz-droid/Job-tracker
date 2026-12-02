@@ -39,9 +39,17 @@
    "status": "answered"
   }
  ],
- "status": "ASK_OWNER",
- "ask_owner": "The advert lists a Class C NSW driver's licence as a qualification, and this is an office role in Carlton, Sydney. You hold a full Victorian licence. Apply anyway?",
- "attempts": [],
+ "status": "OPEN",
+ "ask_owner": "",
+ "attempts": [
+  {
+   "at": "2026-12-02T23:35:16Z",
+   "by": "Grok",
+   "result": "reopened",
+   "note": "owner: apply, given 3 Dec 2026, new standing rule (no yes/no before submitting); advert checked live 3 Dec (question was: The advert lists a Class C NSW driver's licence as a qualification, and this is an office role in Carlton, Sydney. You hold a full Victorian licence. Apply anyway?)",
+   "run": "20261202T233513Z"
+  }
+ ],
  "receipt": {},
  "created_by": "Grok",
  "created_at": "2026-11-30T21:42:38Z",
