@@ -75,6 +75,14 @@
  "source_run": "20261117T212822Z",
  "notes": "Graduate or civil engineer 0-5 years, degree in civil engineering required (BSCE held). Pavement, geotech investigation and design.",
  "advert_pay": "not stated",
+ "outcomes": [
+  {
+   "kind": "rejected",
+   "at": "2026-12-03",
+   "by": "Grok",
+   "note": "SEEK update: application unlikely to progress further"
+  }
+ ],
  "verify_before_submit": [
   "Confirm advert still open"
  ]
