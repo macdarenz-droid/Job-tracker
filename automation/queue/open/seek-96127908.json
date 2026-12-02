@@ -48,6 +48,13 @@
    "result": "reopened",
    "note": "owner: apply, given 3 Dec 2026, new standing rule (no yes/no before submitting); advert checked live 3 Dec (question was: The advert lists a Class C NSW driver's licence as a qualification, and this is an office role in Carlton, Sydney. You hold a full Victorian licence. Apply anyway?)",
    "run": "20261202T233513Z"
+  },
+  {
+   "at": "2026-12-02T23:38:02Z",
+   "by": "Grok",
+   "result": "started",
+   "note": "",
+   "run": "20261202T233757Z"
   }
  ],
  "receipt": {},
