@@ -24,7 +24,7 @@
   "evidence_url": ""
  },
  "questions": [],
- "status": "OPEN",
+ "status": "APPLIED",
  "ask_owner": "",
  "attempts": [
   {
@@ -45,9 +45,21 @@
    "result": "started",
    "note": "",
    "run": "20261203T212833Z"
+  },
+  {
+   "at": "2026-12-03T21:39:12Z",
+   "by": "Grok",
+   "result": "applied",
+   "note": "",
+   "run": "20261203T212833Z"
   }
  ],
- "receipt": {},
+ "receipt": {
+  "at": "2026-12-03T21:39:12Z",
+  "by": "Grok",
+  "kind": "portal_confirmation",
+  "ref": "employer confirmation page shown"
+ },
  "created_by": "import_backlog.py",
  "created_at": "2026-11-13T00:40:00Z",
  "source_run": "20261111T1010Z",
