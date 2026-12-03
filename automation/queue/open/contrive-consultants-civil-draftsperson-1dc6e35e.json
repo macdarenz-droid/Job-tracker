@@ -24,7 +24,7 @@
   "evidence_url": ""
  },
  "questions": [],
- "status": "OPEN",
+ "status": "UNCERTAIN",
  "ask_owner": "",
  "attempts": [
   {
@@ -46,6 +46,13 @@
    "by": "Grok",
    "result": "started",
    "note": "",
+   "run": "20261203T020016Z"
+  },
+  {
+   "at": "2026-12-03T02:04:54Z",
+   "by": "Grok",
+   "result": "uncertain",
+   "note": "careers form submit failed twice 3 Dec; page showed send error and asked to email instead; POST returned ok so not retried or emailed (may already be stored)",
    "run": "20261203T020016Z"
   }
  ],
