@@ -51,7 +51,7 @@
    "status": "answered"
   }
  ],
- "status": "OPEN",
+ "status": "APPLIED",
  "ask_owner": "",
  "attempts": [
   {
@@ -67,9 +67,21 @@
    "result": "started",
    "note": "",
    "run": "20261203T020016Z"
+  },
+  {
+   "at": "2026-12-03T02:01:00Z",
+   "by": "Grok",
+   "result": "applied",
+   "note": "",
+   "run": "20261203T020016Z"
   }
  ],
- "receipt": {},
+ "receipt": {
+  "at": "2026-12-03T02:01:00Z",
+  "by": "Grok",
+  "kind": "seek_confirmation_screen",
+  "ref": "SEEK confirmation screen shown"
+ },
  "created_by": "Grok",
  "created_at": "2026-12-02T21:29:27Z",
  "source_run": "20261202T212616Z",
