@@ -60,6 +60,13 @@
    "result": "reopened",
    "note": "owner: apply, given 3 Dec 2026, new standing rule (no yes/no before submitting); advert checked live 3 Dec (question was: Advert asks for a recently completed civil engineering degree. Bachelor is 2019; Advanced Diploma finished Feb 2026. Apply or skip?)",
    "run": "20261202T233513Z"
+  },
+  {
+   "at": "2026-12-03T02:00:19Z",
+   "by": "Grok",
+   "result": "started",
+   "note": "",
+   "run": "20261203T020016Z"
   }
  ],
  "receipt": {},
