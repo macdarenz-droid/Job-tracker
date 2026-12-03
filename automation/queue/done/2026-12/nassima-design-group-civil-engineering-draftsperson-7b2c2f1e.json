@@ -35,7 +35,7 @@
    "status": "answered"
   }
  ],
- "status": "OPEN",
+ "status": "SKIPPED",
  "ask_owner": "",
  "attempts": [
   {
@@ -69,6 +69,13 @@
    "by": "Grok",
    "result": "started",
    "note": "",
+   "run": "20261203T020016Z"
+  },
+  {
+   "at": "2026-12-03T02:03:01Z",
+   "by": "Grok",
+   "result": "skipped",
+   "note": "advert no longer live: JobsNext shows expired, not accepting applications, checked 3 Dec 2026",
    "run": "20261203T020016Z"
   }
  ],

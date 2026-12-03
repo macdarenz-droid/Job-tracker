@@ -40,6 +40,13 @@
    "result": "reopened",
    "note": "owner: apply, given 3 Dec 2026, new standing rule (no yes/no before submitting); advert checked live 3 Dec (question was: This is an office Civil Draftsperson role in Bella Vista, Sydney. Apply anyway?)",
    "run": "20261202T233513Z"
+  },
+  {
+   "at": "2026-12-03T02:03:05Z",
+   "by": "Grok",
+   "result": "started",
+   "note": "",
+   "run": "20261203T020016Z"
   }
  ],
  "receipt": {},
