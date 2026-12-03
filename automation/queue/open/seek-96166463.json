@@ -26,12 +26,20 @@
  "questions": [],
  "status": "OPEN",
  "ask_owner": "",
- "attempts": [],
+ "attempts": [
+  {
+   "at": "2026-12-03T21:34:53Z",
+   "by": "Grok",
+   "result": "started",
+   "note": "",
+   "run": "20261203T212833Z"
+  }
+ ],
  "receipt": {},
  "created_by": "Grok",
  "created_at": "2026-11-30T21:42:38Z",
  "source_run": "20261130T213331Z",
- "notes": "Full-time laboratory materials technician at the Clarinda laboratory, testing concrete and aggregates. Previous laboratory experience preferred but not essential; training provided. SEEK apply links out. No pay figure stated (competitive hourly rate). No Gmail receipt for Heidelberg Materials. Fit 100 (50 + 25 entry + 15 duty + 10 lane 2).",
+ "notes": "Full-time laboratory materials technician at the Clarinda laboratory, testing concrete and aggregates. Previous laboratory experience preferred but not essential; training provided. SEEK apply links out. No pay figure stated (competitive hourly rate). No Gmail receipt for Heidelberg Materials. Fit 100 (50 + 25 entry + 15 duty + 10 lane 2).\nEarlier application at this employer, for another role or outside the repeat block: seek-96166334 (Concrete Field Tester, APPLIED 2026-12-04).",
  "advert_pay": "not stated",
  "verify_before_submit": [
   "Confirm the advert is still open and still a full-time laboratory materials technician role in Clarinda",
