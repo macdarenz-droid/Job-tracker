@@ -61,6 +61,13 @@
    "result": "reopened",
    "note": "checked: not submitted. Gmail has no SEEK receipt, and a SEEK reminder dated 2 Dec says the started application is not complete. No SEEK applied-list access from here.",
    "run": "20261202T233513Z"
+  },
+  {
+   "at": "2026-12-03T01:32:43Z",
+   "by": "Grok",
+   "result": "started",
+   "note": "",
+   "run": "20261203T013136Z"
   }
  ],
  "receipt": {},
