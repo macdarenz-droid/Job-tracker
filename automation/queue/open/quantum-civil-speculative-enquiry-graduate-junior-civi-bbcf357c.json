@@ -38,6 +38,13 @@
    "by": "Grok",
    "result": "reopened",
    "note": "owner: re-read quantumcivil.com.au/careers on 22 Nov 2026; the page invites people just starting out (quote saved in the entry notes); keep the enquiry (question was: Quantum Civil (Geelong West), an enquiry through its careers form with no advertised job: the careers page text was never saved in the repo, only a runner's note of 11 Nov, so the letter's line about the page cannot be checked. Should a runner re-read quantumcivil.com.au/careers, save its text and confirm it invites people 'just starting out', or should this be dropped? (Answer: re-read or drop.))"
+  },
+  {
+   "at": "2026-12-03T21:37:37Z",
+   "by": "Grok",
+   "result": "started",
+   "note": "",
+   "run": "20261203T212833Z"
   }
  ],
  "receipt": {},
