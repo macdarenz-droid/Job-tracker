@@ -2,34 +2,24 @@
 
 Written by `automation/scripts/queue.py render` from the files in `open/`. Do not edit by hand.
 
-## SEEK (3 open)
+## SEEK (0 open)
 
-| # | Lane | Company | Role | Location | Target | Closes | Link | Note |
-|---|---|---|---|---|---|---|---|---|
-| 1 | drafter | Harrison Friedmann and Associates Pty. Ltd. | Civil Engineering Draftsperson | Carlton, Sydney NSW | not regional | 2026-12-26 (listing expiry) | [seek-96127908](https://www.seek.com.au/job/96127908) |  |
-| 2 | engineer | Chalouhi | Site Engineer | Sydney NSW | not regional | 2026-12-16 (listing expiry) | [seek-95904557](https://www.seek.com.au/job/95904557) |  |
-| 3 | engineer | Roadside Safety Solutions | Graduate Civil Engineer – Estimating | Knoxfield, Melbourne VIC | not regional | not stated | [seek-96127161](https://www.seek.com.au/job/96127161) |  |
+Nothing open.
 
 ## EMAIL (0 open)
 
 Nothing open.
 
-## EMPLOYER_PORTAL (5 open)
+## EMPLOYER_PORTAL (2 open)
 
 | # | Lane | Company | Role | Location | Target | Closes | Link | Note |
 |---|---|---|---|---|---|---|---|---|
-| 1 | drafter | Colliers | Designer, Traffic & Transport | Brisbane QLD | not regional | 2026-12-23 (listing expiry) | [seek-96044347](https://www.seek.com.au/job/96044347) |  |
-| 2 | drafter | Nassima Design Group | Civil Engineering Draftsperson | VIC 3094 (Montmorency, north east Melbourne) VIC | not regional | not stated | [nassima-design-group-civil-engineering-draftsperson-7b2c2f1e](https://jobsnext.com.au/jobs/c660bac0-c53b-4e31-94f7-c141b009c682/view/) |  |
-| 3 | technician | Chadwick Geotechnics Pty Ltd | Field and Laboratory Technician | Dandenong, Melbourne VIC | not regional | 2026-12-18 (advert) | [seek-96017922](https://www.seek.com.au/job/96017922) |  |
-| 4 | technician | Heidelberg Materials | Concrete Field Tester | Oakleigh South, Melbourne VIC | not regional | 2026-12-27 (listing expiry) | [seek-96166334](https://www.seek.com.au/job/96166334) |  |
-| 5 | technician | Heidelberg Materials | Materials Technician | Clarinda, Melbourne VIC | not regional | 2026-12-27 (listing expiry) | [seek-96166463](https://www.seek.com.au/job/96166463) |  |
+| 1 | drafter | Colliers | Designer, Traffic & Transport | Brisbane QLD | not regional | 2026-12-23 (listing expiry) | [seek-96044347](https://www.seek.com.au/job/96044347) | started by Grok, no result recorded |
+| 2 | technician | Chadwick Geotechnics Pty Ltd | Field and Laboratory Technician | Dandenong, Melbourne VIC | not regional | 2026-12-18 (advert) | [seek-96017922](https://www.seek.com.au/job/96017922) | started by Grok, no result recorded |
 
-## EMPLOYER_FORM (2 open)
+## EMPLOYER_FORM (0 open)
 
-| # | Lane | Company | Role | Location | Target | Closes | Link | Note |
-|---|---|---|---|---|---|---|---|---|
-| 1 | drafter | Contrive Consultants | Civil Draftsperson | Bella Vista, Sydney NSW | not regional | not stated | [contrive-consultants-civil-draftsperson-1dc6e35e](https://contriveconsultants.com.au/careers/#apply) |  |
-| 2 | engineer | Quantum Civil | Speculative enquiry: graduate / junior civil site role | Geelong West VIC (possible Warrnambool) | regional | not stated | [quantum-civil-speculative-enquiry-graduate-junior-civi-bbcf357c](https://www.quantumcivil.com.au/careers) |  |
+Nothing open.
 
 ## Waiting on the owner (7)
 
@@ -40,3 +30,7 @@ Nothing open.
 - **Fulton Hogan, Trainee Lab Technician** (EMPLOYER_PORTAL, technician, not regional, closes not stated, `fulton-hogan-trainee-lab-technician-858b2e0e`): No standing answer for 4 form questions: Address Line 1 | Suburb/Locality | State or Territory (options: Australian Capital Territory / New South Wales / Northern Territory / Queensland / South Australia / Tasmania / Victoria / Western Australia) | Postal Code
 - **McConnell Dowell Australia, Junior Project Engineer - Traffic** (EMPLOYER_PORTAL, engineer, not regional, closes 2026-12-05, `seek-95705736`): No standing answer for 7 form questions: How do you describe your gender? (options: Woman / Man / Non-binary / Prefer not to answer) | Address Line 1 | Suburb | State/Province/Region | Postcode | Country (options: Australia / Hong Kong / India / New Zealand / Singapore / United Kingdom / United States) | Are you of Aboriginal or Torres Strait Islander origin? (options: Yes, Aboriginal / Yes, Torres Strait Islander / Yes, both Aboriginal and Torres Strait Islander / No / Prefer not to say)
 - **Core Environmental Projects (Core-EP), Site Engineer** (EMAIL, engineer, not regional, closes not stated, `core-environmental-projects-co-site-engineer-16173bc8`): Held by Claude, not sent: the letter and email say the Advanced Diploma was finished in February 2026, which the owner's 19 Nov email about starting a capstone may contradict. Gmail in:anywhere: only the 17 Nov Junior Drafter email to the same address, no reply.
+
+## Unknown whether it went (1)
+
+- **Contrive Consultants, Civil Draftsperson** (EMPLOYER_FORM, `contrive-consultants-civil-draftsperson-1dc6e35e`, marked uncertain 2026-12-03T02:04:54Z): check the employer's confirmation email before any retry, then `mark contrive-consultants-civil-draftsperson-1dc6e35e applied` with the receipt, or `mark contrive-consultants-civil-draftsperson-1dc6e35e open --note "checked: ..."`
