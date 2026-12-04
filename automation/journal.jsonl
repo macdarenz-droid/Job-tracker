@@ -475,3 +475,4 @@
 {"run_id": "20261203T212833Z", "at": "2026-12-03T21:28:33.000Z", "stage": "start"}
 {"run_id": "20261203T214157Z", "at": "2026-12-03T21:41:57.000Z", "stage": "start"}
 {"run_id": "20261203T214157Z", "at": "2026-12-03T21:43:00.000Z", "stage": "end", "queue_open": 2, "applied": 0, "seek_submitted": 0, "emails_sent": 0, "portal_submitted": 0, "expired_unsubmitted": 0, "replies": 1, "interviews": 0, "new_adverts_screened": 0, "queued": 0, "rejected": 0, "ask_owner": 7, "nothing_new": true, "note": "No EMAIL entry open (Core-EP held for the capstone question). Gmail: ATC Williams Cadet Civil Drafter unsuccessful (recorded in prior_outreach); Morgan Consulting SEEK rejection and Heidelberg receipt already recorded by Grok"}
+{"run_id": "20261204T013049Z", "at": "2026-12-04T01:30:49.000Z", "stage": "start"}
