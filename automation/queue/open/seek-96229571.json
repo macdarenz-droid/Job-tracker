@@ -1,0 +1,76 @@
+{
+ "id": "seek-96229571",
+ "lane": "drafter",
+ "route": "SEEK",
+ "application_type": "ADVERTISED_VACANCY",
+ "company": "Aultun Construction",
+ "role": "Civil Engineering Draftsperson",
+ "location": "Cheltenham, Melbourne VIC",
+ "url": "https://www.seek.com.au/job/96229571",
+ "seek_id": "96229571",
+ "listed_at": "2026-12-02",
+ "closes_at": "",
+ "closes_source": "none",
+ "fit": 75,
+ "sponsorship_signal": "",
+ "regional": false,
+ "resume_variant": "drafter",
+ "relocation_line": "",
+ "cover_letter_text": "Hi,\n\nMy name's Marc. I graduated in February 2026 with an Advanced Diploma of Civil Construction Design, and I'd like to start as a civil engineering draftsperson. Your team prepares and coordinates civil drawings and technical documentation for residential and mixed-use developments, which is the work I trained for.\n\nDuring the course I prepared civil drawings in AutoCAD and Civil 3D for roads, earthworks and stormwater drainage. Before that, on building sites in the Philippines, I reviewed drawings against the work and helped coordinate with engineers and construction teams.\n\nI have full working rights in Australia (Subclass 485 visa). Happy to chat any time.\n\nKind regards,\nMarc Darenz Masarate\n",
+ "email": {
+  "to": "",
+  "subject": "",
+  "body": "",
+  "evidence_url": ""
+ },
+ "questions": [
+  {
+   "question": "Which of the following Microsoft Office products are you experienced with?",
+   "options": [],
+   "answer": "Word, Excel, Outlook",
+   "basis": "answers.owner_answers",
+   "status": "answered"
+  },
+  {
+   "question": "How many years' experience do you have in the construction industry?",
+   "options": [],
+   "answer": "Less than 1 year (11 months, April 2019 to February 2020)",
+   "basis": "answers.years_of_experience.civil engineer, site engineer, project engineer, construction industry",
+   "status": "answered"
+  },
+  {
+   "question": "Do you have a current Police Check (National Police Certificate) for employment?",
+   "options": [],
+   "answer": "No. Willing to obtain a new check.",
+   "basis": "answers.police_check",
+   "status": "answered"
+  },
+  {
+   "question": "Do you have a current Australian driver's licence?",
+   "options": [],
+   "answer": "Yes",
+   "basis": "answers.drivers_licence",
+   "status": "answered"
+  }
+ ],
+ "status": "OPEN",
+ "ask_owner": "",
+ "attempts": [],
+ "receipt": {},
+ "created_by": "Grok",
+ "created_at": "2026-12-04T21:40:33Z",
+ "source_run": "20261204T213350Z",
+ "notes": "Screened 5 Dec 2026 Melbourne. Lane drafter from duties (civil drawings and technical documentation). Fit 75 (lane-fit-v3: 50 base, +0 entry-level wording, +15 duty overlap, +10 lane 1). No mandatory bars. sponsorship_signal empty. listed_at 2026-12-02 from posted 3d ago. No closing date. advert_pay not stated (Salary match badge only). Second URL https://au.seek.com/job/96229571.",
+ "advert_pay": "not stated",
+ "verify_before_submit": [
+  "Confirm the advert is still open, still Civil Engineering Draftsperson at Aultun Construction in Cheltenham, Melbourne, full time, and that apply is SEEK Quick apply",
+  "Employer question options were not visible at screening; if the on-screen options differ, re-run queue.py answer --from-file with the exact wording and options before ticking anything",
+  "Microsoft Office products: give Word, Excel, Outlook only; never tick anything else",
+  "Years in the construction industry: choose the option that contains 11 months, usually Less than 1 year; never inflate",
+  "Police Check for employment: queue.py answer returned No (the March 2026 AFP check was not issued for an employer)",
+  "Re-run queue.py answer on the exact Police Check wording; only Yes if it is simply whether a current check is held",
+  "Current Australian driver's licence: Yes, full Victorian; automatic only; never claim manual",
+  "Do not claim paid drafting experience; AutoCAD and Civil 3D work in the letter is from the Advanced Diploma",
+  "Resume file: documents/resume/Marc_Masarate_Resume_Drafter.pdf (sha256 a1f6878aff425dc5537a6fcf1f4fd85de2955f8187da8a8652088fe0afba2e3e)"
+ ]
+}
