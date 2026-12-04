@@ -129,8 +129,8 @@
    "status": "answered"
   }
  ],
- "status": "ASK_OWNER",
- "ask_owner": "No standing answer for 5 form questions: First Name (legal name shown on your Drivers Licence/Passport): | Surname (legal name shown on your Drivers Licence/Passport): | Residential Address: | Do you identify as an Aboriginal or Torres Strait Islander? (options: Yes / No) | What is your current residential address?",
+ "status": "EXPIRED",
+ "ask_owner": "",
  "attempts": [
   {
    "at": "2026-11-15T06:35:28Z",
@@ -144,6 +144,12 @@
    "by": "Grok",
    "result": "asked_owner",
    "note": "form question with no standing answer: First Name (legal name shown on your Drivers Licence/Passport):"
+  },
+  {
+   "at": "2026-12-04T21:33:50Z",
+   "by": "queue.py expire",
+   "result": "expired",
+   "note": "closed 2026-12-04 (listing_expiry), never submitted"
   }
  ],
  "receipt": {},
