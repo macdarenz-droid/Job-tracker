@@ -248,8 +248,8 @@
    "status": "answered"
   }
  ],
- "status": "ASK_OWNER",
- "ask_owner": "No standing answer for 7 form questions: How do you describe your gender? (options: Woman / Man / Non-binary / Prefer not to answer) | Address Line 1 | Suburb | State/Province/Region | Postcode | Country (options: Australia / Hong Kong / India / New Zealand / Singapore / United Kingdom / United States) | Are you of Aboriginal or Torres Strait Islander origin? (options: Yes, Aboriginal / Yes, Torres Strait Islander / Yes, both Aboriginal and Torres Strait Islander / No / Prefer not to say)",
+ "status": "EXPIRED",
+ "ask_owner": "",
  "attempts": [
   {
    "at": "2026-11-15T06:43:42Z",
@@ -276,6 +276,12 @@
    "by": "Grok",
    "result": "asked_owner",
    "note": "form question with no standing answer: How do you describe your gender?"
+  },
+  {
+   "at": "2026-12-05T21:27:50Z",
+   "by": "queue.py expire",
+   "result": "expired",
+   "note": "closed 2026-12-05 (listing_expiry), never submitted"
   }
  ],
  "receipt": {},
