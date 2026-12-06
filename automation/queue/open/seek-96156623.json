@@ -1,0 +1,104 @@
+{
+ "id": "seek-96156623",
+ "lane": "engineer",
+ "route": "SEEK",
+ "application_type": "ADVERTISED_VACANCY",
+ "company": "Advanteering Civil Engineers",
+ "role": "Graduate/Junior Engineer",
+ "location": "West Perth, Perth WA",
+ "url": "https://www.seek.com.au/job/96156623",
+ "seek_id": "96156623",
+ "listed_at": "2026-11-26",
+ "closes_at": "2026-12-27",
+ "closes_source": "listing_expiry",
+ "fit": 90,
+ "sponsorship_signal": "",
+ "regional": true,
+ "resume_variant": "engineer",
+ "relocation_line": "I will relocate to Perth for this role and can start three weeks after an offer.",
+ "cover_letter_text": "Hi,\n\nMy name's Marc. I graduated in February 2026 with an Advanced Diploma of Civil Construction Design, and I also have a Bachelor of Science in Civil Engineering from 2019. I'd like to start as a graduate or junior engineer on your civil and marine projects.\n\nAt Advanteering I'd be supporting delivery on site: inspections, quality and safety, and coordinating subcontractors, which is the kind of practical experience I want to build. During the course I prepared civil drawings in AutoCAD and Civil 3D for roads, earthworks and stormwater drainage. Before that, on building sites in the Philippines, I reviewed drawings against the work and helped coordinate with engineers and construction teams.\n\nI have full working rights in Australia (Subclass 485 visa). I will relocate to Perth for this role and can start three weeks after an offer. Happy to chat any time.\n\nKind regards,\nMarc Darenz Masarate",
+ "email": {
+  "to": "",
+  "subject": "",
+  "body": "",
+  "evidence_url": ""
+ },
+ "questions": [
+  {
+   "question": "Which of the following statements best describes your right to work in Australia?",
+   "options": [],
+   "answer": "Subclass 485 Temporary Graduate visa with full working rights until December 2027.",
+   "basis": "answers.right_to_work.free_text",
+   "status": "answered"
+  },
+  {
+   "question": "Do you hold a Construction Induction Safety certificate (White Card)?",
+   "options": [],
+   "answer": "Yes",
+   "basis": "answers.white_card",
+   "status": "answered"
+  },
+  {
+   "question": "Do you have a current Australian driver's licence?",
+   "options": [],
+   "answer": "Yes",
+   "basis": "answers.drivers_licence",
+   "status": "answered"
+  },
+  {
+   "question": "Have you completed a qualification in civil engineering?",
+   "options": [],
+   "answer": "Yes: Bachelor of Science in Civil Engineering (2019)",
+   "basis": "answers.qualification_questions.civil engineering",
+   "status": "answered"
+  },
+  {
+   "question": "How many years' experience do you have as a civil engineer?",
+   "options": [],
+   "answer": "Less than 1 year (11 months, April 2019 to February 2020)",
+   "basis": "answers.years_of_experience.civil engineer, site engineer, project engineer, construction industry",
+   "status": "answered"
+  },
+  {
+   "question": "How many years' experience do you have in the construction industry?",
+   "options": [],
+   "answer": "Less than 1 year (11 months, April 2019 to February 2020)",
+   "basis": "answers.years_of_experience.civil engineer, site engineer, project engineer, construction industry",
+   "status": "answered"
+  },
+  {
+   "question": "Have you completed a qualification in engineering?",
+   "options": [],
+   "answer": "Yes",
+   "basis": "answers.qualification_questions.engineering",
+   "status": "answered"
+  },
+  {
+   "question": "What's your expected annual base salary?",
+   "options": [],
+   "answer": "90000",
+   "basis": "answers.expected_salary.rule",
+   "status": "answered"
+  }
+ ],
+ "status": "OPEN",
+ "ask_owner": "",
+ "attempts": [],
+ "receipt": {},
+ "created_by": "Grok",
+ "created_at": "2026-12-06T21:30:40Z",
+ "source_run": "20261206T212807Z",
+ "notes": "Screened 7 Dec 2026 Melbourne from a 6 Dec 8:48 PM Dot lead. Lane engineer from Graduate/Junior title and site duties (inspections, subcontractor coordination, quality and safety on site, mentoring). Fit 90 (lane-fit-v3: 50 base, +25 entry-level, +15 duty overlap, +0 not lane 1 or 2). No mandatory bars. Previous civil construction exposure is desirable only. Degree in Civil Engineering is not a named Australian degree. Based in West Perth but duties are site-facing on Perth metropolitan projects, not a desk/office role, so applied under the Australia-wide site rule rather than the Melbourne-office check. sponsorship_signal empty. listed_at 2026-11-26. Listing expiry 2026-12-27. advert_pay $90,000 – $130,000 per year. Second URL https://au.seek.com/job/96156623.",
+ "advert_pay": "$90,000 – $130,000 per year",
+ "verify_before_submit": [
+  "Confirm the advert is still open, still Graduate/Junior Engineer at Advanteering Civil Engineers in West Perth, full time, pay $90,000–$130,000, and that apply is SEEK Quick apply",
+  "Employer question options were not visible at screening; if the on-screen options differ, re-run queue.py answer --from-file with the exact wording and options before ticking anything",
+  "Right to work: choose the option that names a graduate temporary work visa (Subclass 485); never citizen, PR/NZ citizen, or sponsorship required",
+  "White Card: Yes (WorkCover Site Induction Training Card counts)",
+  "Current Australian driver's licence: Yes, Victorian automatic only; do not claim a manual licence",
+  "Qualification in civil engineering: Yes; qualification in engineering: Yes",
+  "Years as a civil engineer and years in the construction industry: choose the option that contains 11 months, usually Less than 1 year; never inflate",
+  "Expected annual base salary: queue.py answer returned 90000 (the bottom of the advertised $90,000–$130,000 range); if SEEK pre-fills the advertised pay, submit at the advert pay",
+  "Relocation line is already in the cover letter; do not promise who pays for the move"
+ ]
+}
