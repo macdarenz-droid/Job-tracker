@@ -24,14 +24,21 @@
   "evidence_url": ""
  },
  "questions": [],
- "status": "OPEN",
- "ask_owner": "",
+ "status": "ASK_OWNER",
+ "ask_owner": "Indeed sent the advert to a sign-in page after a bot check, so the advert and apply form could not be seen. Sign in to Indeed on the box browser, or skip?",
  "attempts": [
   {
    "at": "2026-12-07T21:53:19Z",
    "by": "Grok",
    "result": "started",
    "note": "",
+   "run": "20261207T213032Z"
+  },
+  {
+   "at": "2026-12-07T21:54:36Z",
+   "by": "Grok",
+   "result": "asked_owner",
+   "note": "Indeed sent the advert to a sign-in page after a bot check, so the advert and apply form could not be seen. Sign in to Indeed on the box browser, or skip?",
    "run": "20261207T213032Z"
   }
  ],
