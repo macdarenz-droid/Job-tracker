@@ -1,0 +1,42 @@
+{
+ "id": "fusion-network-solutions-civil-engineering-draftsperson-8732ac63",
+ "lane": "drafter",
+ "route": "EMPLOYER_PORTAL",
+ "application_type": "ADVERTISED_VACANCY",
+ "company": "Fusion Network Solutions",
+ "role": "Civil Engineering Draftsperson",
+ "location": "Glen Waverley VIC",
+ "url": "https://au.indeed.com/viewjob?jk=0df22f7787bfd4e7",
+ "seek_id": "",
+ "listed_at": "",
+ "closes_at": "",
+ "closes_source": "none",
+ "fit": 75,
+ "sponsorship_signal": "",
+ "regional": null,
+ "resume_variant": "drafter",
+ "relocation_line": "",
+ "cover_letter_text": "Hi,\n\nMy name's Marc. I graduated in February 2026 with an Advanced Diploma of Civil Construction Design, and I'd like to join Fusion Network Solutions as a civil engineering draftsperson.\n\nDuring the diploma I prepared and reviewed drawings in AutoCAD and Civil 3D, including roads, earthworks and drainage. On site in the Philippines I reviewed drawings and checked them against the work.\n\nI have full working rights in Australia (Subclass 485 visa). I can start three weeks after an offer. Happy to chat any time.\n\nKind regards,\nMarc Darenz Masarate\n",
+ "email": {
+  "to": "",
+  "subject": "",
+  "body": "",
+  "evidence_url": ""
+ },
+ "questions": [],
+ "status": "OPEN",
+ "ask_owner": "",
+ "attempts": [],
+ "receipt": {},
+ "created_by": "Grok",
+ "created_at": "2026-12-07T21:52:43Z",
+ "source_run": "20261207T213032Z",
+ "notes": "Dot lead 8 Dec 2026 7:44 AM Melbourne, Indeed jk 0df22f7787bfd4e7. Lane drafter: civil drawings for drainage, pits and pipes, roads, AutoCAD and Civil 3D. Diploma or equivalent, or at least three years: the diploma alternative means the three years is not a mandatory bar. Demonstrated experience preparing civil drawings is not a stated two-year minimum. Full time permanent. Glen Waverley is Melbourne. Indeed apply, same route family as Glenview which hit an Indeed bot check. Fit 75 (50 + 15 duty overlap + 10 lane 1). No entry-level title.",
+ "advert_pay": "$85,000 a year",
+ "verify_before_submit": [
+  "Confirm the Indeed advert is still open and still Civil Engineering Draftsperson at Fusion Network Solutions in Glen Waverley, full time",
+  "Do not claim paid drafting years or telecommunications experience",
+  "Salary if asked: advert states $85,000 a year, so use the advertised pay",
+  "Stop at an Indeed sign-in or bot check and do not ask again if that is the same Glenview blocker"
+ ]
+}
