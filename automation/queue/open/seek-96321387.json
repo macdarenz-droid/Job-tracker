@@ -1,0 +1,82 @@
+{
+ "id": "seek-96321387",
+ "lane": "drafter",
+ "route": "SEEK",
+ "application_type": "ADVERTISED_VACANCY",
+ "company": "de Witt Consulting",
+ "role": "Survey Draftsperson",
+ "location": "Charlestown, Newcastle, Maitland & Hunter NSW",
+ "url": "https://www.seek.com.au/job/96321387",
+ "seek_id": "96321387",
+ "listed_at": "2026-12-07",
+ "closes_at": "2027-01-06",
+ "closes_source": "listing_expiry",
+ "fit": 70,
+ "sponsorship_signal": "",
+ "regional": true,
+ "resume_variant": "drafter",
+ "relocation_line": "I will relocate to Newcastle for this role and can start three weeks after an offer.",
+ "cover_letter_text": "Hi,\n\nMy name's Marc. I graduated in February 2026 with an Advanced Diploma of Civil Construction Design, and I'd like to join your Newcastle drafting team as a draftsperson. Your advert says the team uses AutoCAD Civil 3D for the office's drafting, and that's the work I want to do.\n\nDuring the diploma I prepared and reviewed drawings in AutoCAD and Civil 3D, including road geometry, earthworks and drainage. On site in the Philippines I reviewed drawings and checked them against the work.\n\nI will relocate to Newcastle for this role and can start three weeks after an offer. I have full working rights in Australia (Subclass 485 visa). Happy to chat any time.\n\nKind regards,\nMarc Darenz Masarate\n",
+ "email": {
+  "to": "",
+  "subject": "",
+  "body": "",
+  "evidence_url": ""
+ },
+ "questions": [
+  {
+   "question": "Which of the following statements best describes your right to work in Australia?",
+   "options": [],
+   "answer": "Subclass 485 Temporary Graduate visa with full working rights until December 2027.",
+   "basis": "answers.right_to_work.free_text",
+   "status": "answered"
+  },
+  {
+   "question": "What's your expected annual base salary?",
+   "options": [],
+   "answer": "65000 to 75000",
+   "basis": "answers.expected_salary.rule",
+   "status": "answered"
+  },
+  {
+   "question": "How many years' experience do you have as a Survey Draftsperson?",
+   "options": [],
+   "answer": "No paid drafting role. Prepared and reviewed drawings in AutoCAD and Civil 3D in the Advanced Diploma of Civil Construction Design (February 2024 to February 2026).",
+   "basis": "answers.years_of_experience.drafter, draftsperson, designer, CAD",
+   "status": "answered"
+  },
+  {
+   "question": "How much notice are you required to give your current employer?",
+   "options": [],
+   "answer": "3 weeks",
+   "basis": "answers.notice_period",
+   "status": "answered"
+  },
+  {
+   "question": "Do you have Engineering Drawing Interpretation experience?",
+   "options": [],
+   "answer": "Yes",
+   "basis": "answers.experience_yes_no.engineering drawing interpretation",
+   "status": "answered"
+  }
+ ],
+ "status": "OPEN",
+ "ask_owner": "",
+ "attempts": [],
+ "receipt": {},
+ "created_by": "Grok",
+ "created_at": "2026-12-07T21:44:01Z",
+ "source_run": "20261207T213032Z",
+ "notes": "Screened 8 Dec 2026 Melbourne morning SEEK sweep (d3). Lane drafter: drafting team using AutoCAD Civil 3D for set out, deposited, detail and identification plans. seek.py lane: drafter. Earlier decision D48 published a de Witt Survey Draftsperson (Gosford) as drafter, fit 66. No stated minimum years. Survey-industry background is highly regarded, not essential. Full time; 4-day week or RDO optional. Fit 70 (50 + 0 entry-level + 10 duty overlap Civil 3D drafting + 10 lane 1). Newcastle is regional for ranking only. sponsorship_signal empty. SEEK apply, not a link out.",
+ "advert_pay": "not stated",
+ "verify_before_submit": [
+  "Confirm the advert is still open and still a full-time Survey Draftsperson role at de Witt Consulting in the Newcastle office",
+  "Confirm SEEK's own apply button, not a link out",
+  "Right to work: choose the option that names a graduate temporary work visa (Subclass 485); never citizen or permanent resident",
+  "Years as a Survey Draftsperson: lowest option; free text if offered is no paid drafting role, drawings in AutoCAD and Civil 3D in the Advanced Diploma",
+  "Expected salary: advert pay not stated, so $65,000 to $75,000",
+  "Notice: 3 weeks",
+  "Do not claim survey-plan or survey-industry experience",
+  "The 4-day week or RDO is an optional flexible arrangement; the listing is full time"
+ ]
+}

@@ -1,0 +1,39 @@
+{
+  "lane": "drafter",
+  "route": "SEEK",
+  "company": "de Witt Consulting",
+  "role": "Survey Draftsperson",
+  "url": "https://www.seek.com.au/job/96321387",
+  "seek_id": "96321387",
+  "advert_pay": "not stated",
+  "closes_at": "2027-01-06",
+  "closes_source": "listing_expiry",
+  "sponsorship_signal": "",
+  "location": "Charlestown, Newcastle, Maitland & Hunter NSW",
+  "listed_at": "2026-12-07",
+  "fit": 70,
+  "resume_variant": "drafter",
+  "relocation_line": "I will relocate to Newcastle for this role and can start three weeks after an offer.",
+  "application_type": "ADVERTISED_VACANCY",
+  "questions": [
+    "Which of the following statements best describes your right to work in Australia?",
+    "What's your expected annual base salary?",
+    "How many years' experience do you have as a Survey Draftsperson?",
+    "How much notice are you required to give your current employer?",
+    "Do you have Engineering Drawing Interpretation experience?"
+  ],
+  "verify_before_submit": [
+    "Confirm the advert is still open and still a full-time Survey Draftsperson role at de Witt Consulting in the Newcastle office",
+    "Confirm SEEK's own apply button, not a link out",
+    "Right to work: choose the option that names a graduate temporary work visa (Subclass 485); never citizen or permanent resident",
+    "Years as a Survey Draftsperson: lowest option; free text if offered is no paid drafting role, drawings in AutoCAD and Civil 3D in the Advanced Diploma",
+    "Expected salary: advert pay not stated, so $65,000 to $75,000",
+    "Notice: 3 weeks",
+    "Do not claim survey-plan or survey-industry experience",
+    "The 4-day week or RDO is an optional flexible arrangement; the listing is full time"
+  ],
+  "notes": "Screened 8 Dec 2026 Melbourne morning SEEK sweep (d3). Lane drafter: drafting team using AutoCAD Civil 3D for set out, deposited, detail and identification plans. seek.py lane: drafter. Earlier decision D48 published a de Witt Survey Draftsperson (Gosford) as drafter, fit 66. No stated minimum years. Survey-industry background is highly regarded, not essential. Full time; 4-day week or RDO optional. Fit 70 (50 + 0 entry-level + 10 duty overlap Civil 3D drafting + 10 lane 1). Newcastle is regional for ranking only. sponsorship_signal empty. SEEK apply, not a link out.",
+  "source_run": "20261207T213032Z",
+  "cover_letter_text": "Hi,\n\nMy name's Marc. I graduated in February 2026 with an Advanced Diploma of Civil Construction Design, and I'd like to join your Newcastle drafting team as a draftsperson. Your advert says the team uses AutoCAD Civil 3D for the office's drafting, and that's the work I want to do.\n\nDuring the diploma I prepared and reviewed drawings in AutoCAD and Civil 3D, including road geometry, earthworks and drainage. On site in the Philippines I reviewed drawings and checked them against the work.\n\nI will relocate to Newcastle for this role and can start three weeks after an offer. I have full working rights in Australia (Subclass 485 visa). Happy to chat any time.\n\nKind regards,\nMarc Darenz Masarate\n",
+  "advert_text": "Survey Draftsperson\nde Witt Consulting are a well-established and respected Surveying, Town Planning, Ecology and Project Management Company - with Offices in Newcastle, the Central Coast and the Mid Western region.\nWe currently have a great opportunity for a Survey Draftsperson to join our Newcastle Team.\nOur office undertakes a wide range of surveying projects across multiple disciplines including construction, engineering, cadastral, DTM, Laser Scanning and Drone Surveys.\nThe successful applicant will enjoy a role performing the drafting services of our Newcastle office within our drafting team of four.\nThe work will consist of using AutoCAD Civil 3D software to undertake drafting tasks associated with surveys including set out plans, deposited plans, detail plans and identification plans.\nKnowledge and background in the survey industry would be highly regarded.\nThere are opportunities for an interested candidate to learn Sewer and Water Design, Laser Scanning and 3D Modelling.\nPlease apply via SEEK with your resume and a short cover letter outlining your suitability for the role."
+}
