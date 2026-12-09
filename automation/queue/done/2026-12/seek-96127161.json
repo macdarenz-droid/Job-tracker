@@ -87,6 +87,14 @@
  "source_run": "20261202T212616Z",
  "notes": "Knoxfield Melbourne. Estimating, tendering and site visits; no estimating experience required. No close date or visa policy on the advert. Found via Dot on 2 Dec. SEEK showed posted 7d ago as at 3 Dec.",
  "advert_pay": "$65,000 – $70,000 per year",
+ "outcomes": [
+  {
+   "kind": "rejected",
+   "at": "2026-12-09",
+   "by": "Grok",
+   "note": "SEEK update: unlikely to progress"
+  }
+ ],
  "verify_before_submit": [
   "Confirm the advert is still open and still uses SEEK apply.",
   "Confirm the recently completed degree wording is still on the advert.",
