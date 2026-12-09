@@ -1,0 +1,32 @@
+{
+  "lane": "engineer",
+  "route": "SEEK",
+  "company": "Intent Rail Pty Ltd",
+  "role": "Engineer",
+  "url": "https://www.seek.com.au/job/96369645",
+  "seek_id": "96369645",
+  "location": "Bathurst, Blue Mountains & Central West NSW",
+  "listed_at": "2026-12-09",
+  "closes_at": "2027-01-08",
+  "closes_source": "listing_expiry",
+  "advert_pay": "not stated",
+  "fit": 65,
+  "resume_variant": "engineer",
+  "relocation_line": "I can move to Bathurst and start three weeks after an offer",
+  "application_type": "ADVERTISED_VACANCY",
+  "advert_text": "Help us build rail and civil projects that matter\nIntent Rail & Civil is a Bathurst-based contractor delivering rail, civil, fencing and vegetation management works across regional NSW and interstate. We are ISO 9001, 14001 and 45001 certified and growing fast.\nWe're looking for a practical Site Engineer to help deliver our projects, from level crossing upgrades to bridge demolitions and everything in between. Reporting to our experienced Project Engineer, you'll work closely with our Directors and Supervisory staff, and you'll get real responsibility and the support to grow with us.\nWhat you'll be doing\n- Providing engineering support, in the office and on site, across level crossings, bridge works, drainage, earthworks and fencing\n- Assisting with estimating and tendering, including quantity take-offs, pricing and tender submissions\n- Reading, interpreting and checking design drawings, specifications and client standards\n- Carrying out site inspections for tenders, upcoming works and projects under way\n- Setting out works and completing as-built surveys and conformance records\n- Preparing and reviewing work packs, method statements, ITPs and quality records\n- Coordinating hold points, inspections and testing with clients and subcontractors\n- Raising and tracking RFIs, variations and non-conformances\n- Supporting our HSEQ team with SWMS, risk assessments and site safety\n- Preparing handover and completion documentation\nAbout you\n- A degree in Civil Engineering, or an Associate Diploma or Advanced Diploma with relevant site experience\n- Site experience in civil and rail construction is highly regarded\n- Exposure to estimating or tendering\n- Competent reading drawings and working to specifications\n- A good working knowledge of quality systems and ITPs\n- A confident, assertive and clear communicator with field staff, clients and subcontractors\n- Current driver's licence and White Card (we'll support you to get your RIW card)\n- Able to work full-time from our Bathurst office and travel to sites – at times working away from home\nWhat we offer\n- Varied work across regional NSW and interstate projects\n- A close-knit team where your input shapes how we do things\n- Support for professional development and training\n- Competitive remuneration and site vehicle\nIntent Rail & Civil is an equal opportunity employer. Aboriginal and Torres Strait Islander people are encouraged to apply.",
+  "cover_letter_text": "Hi,\n\nMy name's Marc. I graduated in February 2026 with an Advanced Diploma of Civil Construction Design, and I'd like to join Intent Rail & Civil as a site engineer. Level crossing upgrades and bridge works across regional NSW are the kind of hands-on work I want to learn.\n\nOn subdivision and renovation sites in the Philippines I carried out site inspections and quality checks, and kept site reports and material records. In the diploma I prepared and reviewed drawings in AutoCAD and Civil 3D, and put together cost estimates and bills of quantities. I also hold a White Card and a driver's licence.\n\nI can move to Bathurst and start three weeks after an offer, and I'm happy to travel to sites. I have full working rights in Australia (Subclass 485 visa). Happy to chat any time.\n\nKind regards,\nMarc Darenz Masarate\n",
+  "questions": [
+    "Which of the following statements best describes your right to work in Australia?",
+    "How much notice are you required to give your current employer?",
+    "Have you completed a qualification in civil engineering?",
+    "How many years of estimating experience do you have?"
+  ],
+  "verify_before_submit": [
+    "Confirm the SEEK advert is still open and still the Site Engineer role at Intent Rail in Bathurst, full time, with SEEK's own apply",
+    "Estimating years: coursework only, never claim a paid estimating role",
+    "Do not claim rail or RIW experience"
+  ],
+  "notes": "Lane engineer: site engineer under a project engineer; advert accepts a civil degree or an Advanced Diploma with relevant site experience and states no minimum years. Site experience is Philippines 2019-2020. White Card and driver's licence held; RIW supported by employer. Fit 65 (50 + 15 duty overlap: inspections, drawings, ITPs and quality records, site documentation). Bathurst is regional NSW, outside daily travel of Melton.",
+  "source_run": "20261209T212828Z"
+}
