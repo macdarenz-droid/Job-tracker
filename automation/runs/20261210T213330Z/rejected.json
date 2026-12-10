@@ -1,0 +1,515 @@
+[
+  {
+    "seek_id": "96391436",
+    "company": "Hatch Pty Ltd",
+    "role": "Civil Drafter - Roads & Highways",
+    "location": "Brisbane QLD",
+    "url": "https://www.seek.com.au/job/96391436",
+    "decision": "REJECT",
+    "reason": "Required prior experience in a highways drafting role in the TMR environment (mandatory experience he lacks); also a Brisbane office role."
+  },
+  {
+    "seek_id": "96399845",
+    "company": "Contract Personnel",
+    "role": "Civil Drafter",
+    "location": "Brisbane QLD",
+    "url": "https://www.seek.com.au/job/96399845",
+    "decision": "REJECT",
+    "reason": "Contract role via agency; ideally 5+ years drafting on TMR, rail or water projects."
+  },
+  {
+    "seek_id": "96356394",
+    "company": "CPB Contractors Pty Limited",
+    "role": "2027 Graduate Civil Engineer",
+    "location": "Sydney NSW",
+    "url": "https://www.seek.com.au/job/96356394",
+    "decision": "REJECT",
+    "reason": "Formal graduate program (CPB Contractors 2027 graduate intake): excluded."
+  },
+  {
+    "seek_id": "96356393",
+    "company": "CIMIC Graduates - CPB Contractors",
+    "role": "2027 Graduate Civil Engineer",
+    "location": "Melbourne VIC",
+    "url": "https://www.seek.com.au/job/96356393",
+    "decision": "REJECT",
+    "reason": "Formal graduate program (CPB Contractors 2027 graduate intake): excluded."
+  },
+  {
+    "seek_id": "96354208",
+    "company": "Coffey Testing Pty Ltd",
+    "role": "Construction Materials Testing Technician - Entry-Level",
+    "location": "Somersby, Gosford & Central Coast NSW",
+    "url": "https://www.seek.com.au/job/96354208",
+    "decision": "REJECT",
+    "reason": "Same employer and role as queued ASK_OWNER entry seek-95866662 (Coffey CMT Technician Entry-Level, Adelaide): repeat block."
+  },
+  {
+    "seek_id": "96344818",
+    "company": "Novaskill",
+    "role": "Transport & Civil Infrastructure Traineeship",
+    "location": "Cromer, Sydney NSW",
+    "url": "https://www.seek.com.au/job/96344818",
+    "decision": "REJECT",
+    "reason": "Traineeship (Novaskill transport and civil traineeship): trainee pathway excluded; advert text not fetched by the sweep."
+  },
+  {
+    "seek_id": "96383237",
+    "company": "Evolve Scientific",
+    "role": "Laboratory Technician",
+    "location": "Birkenhead, Adelaide SA",
+    "url": "https://www.seek.com.au/job/96383237",
+    "decision": "REJECT",
+    "reason": "Contract/temp agency lab role with chemistry testing duties: not full-time and outside the civil technician lane."
+  },
+  {
+    "seek_id": "96395002",
+    "company": "Coho Resources",
+    "role": "Calibration Laboratory Technician",
+    "location": "Roma, Western QLD",
+    "url": "https://www.seek.com.au/job/96395002",
+    "decision": "REJECT",
+    "reason": "Calibration laboratory for oil and gas instruments: not civil materials testing, outside the technician lane."
+  },
+  {
+    "seek_id": "96376897",
+    "company": "Engineering Digitalent",
+    "role": "Civil Designer",
+    "location": "Sunshine Coast QLD",
+    "url": "https://www.seek.com.au/job/96376897",
+    "decision": "REJECT",
+    "reason": "Asks for an experienced 12D Civil Designer with 5 to 10 years."
+  },
+  {
+    "seek_id": "96352586",
+    "company": "UGL - Corporate",
+    "role": "Civil Engineering Graduate",
+    "location": "Sydney NSW",
+    "url": "https://www.seek.com.au/job/96352586",
+    "decision": "REJECT",
+    "reason": "Formal graduate program (UGL Civil Engineering Graduate): excluded."
+  },
+  {
+    "seek_id": "96352490",
+    "company": "UGL - Corporate",
+    "role": "Civil Engineering Graduate",
+    "location": "Melbourne VIC",
+    "url": "https://www.seek.com.au/job/96352490",
+    "decision": "REJECT",
+    "reason": "Formal graduate program (UGL Civil Engineering Graduate): excluded."
+  },
+  {
+    "seek_id": "96373617",
+    "company": "Aspect Personnel",
+    "role": "Structural Drafter | Revit | Buildings",
+    "location": "Melbourne VIC",
+    "url": "https://www.seek.com.au/job/96373617",
+    "decision": "REJECT",
+    "reason": "Intermediate to senior structural modeller (circa 5+ years, Revit Structures, buildings); agency with no named employer."
+  },
+  {
+    "seek_id": "96355513",
+    "company": "Colliers",
+    "role": "Graduate Engineer, Civil",
+    "location": "Bokarina, Sunshine Coast QLD",
+    "url": "https://www.seek.com.au/job/96355513",
+    "decision": "REJECT",
+    "reason": "Duplicate: already in the queue as seek-96355513 (Colliers Graduate Engineer, Civil, ASK_OWNER)."
+  },
+  {
+    "seek_id": "96404209",
+    "company": "CPB Contractors QLD & PNG",
+    "role": "Project Engineer (Civil) ",
+    "location": "Surat, Western QLD",
+    "url": "https://www.seek.com.au/job/96404209",
+    "decision": "REJECT",
+    "reason": "Experienced Project Engineer (degree, business and budget management at similar level) on a FIFO gas project."
+  },
+  {
+    "seek_id": "96364228",
+    "company": "Civil Services Group Pty Ltd",
+    "role": "Civil Site Engineer (Structures) - BHTSP - Gen",
+    "location": "Rockhampton, Rockhampton & Capricorn Coast QLD",
+    "url": "https://www.seek.com.au/job/96364228",
+    "decision": "REJECT",
+    "reason": "Not full-time (SEEK work type Contract/Temp, Casual/Vacation)."
+  },
+  {
+    "seek_id": "96354297",
+    "company": "Heidelberg Materials",
+    "role": "Concrete Field Tester | Granville",
+    "location": "Granville, Sydney NSW",
+    "url": "https://www.seek.com.au/job/96354297",
+    "decision": "REJECT",
+    "reason": "Repeat block: already applied to Heidelberg Materials Concrete Field Tester (seek-96166334, Oakleigh South)."
+  },
+  {
+    "seek_id": "96392736",
+    "company": "Albem Operations Pty Ltd",
+    "role": "Project Engineer – Civil Construction",
+    "location": "Townsville, Northern QLD",
+    "url": "https://www.seek.com.au/job/96392736",
+    "decision": "REJECT",
+    "reason": "Experienced Project Engineer (PQR duties, environmental management plans, demonstrated PE experience)."
+  },
+  {
+    "seek_id": "96397382",
+    "company": "Zenith Search",
+    "role": "Project Engineer - Water Infrastructure",
+    "location": "Brisbane QLD",
+    "url": "https://www.seek.com.au/job/96397382",
+    "decision": "REJECT",
+    "reason": "Agency expression of interest for all levels, not a specific vacancy; no named employer."
+  },
+  {
+    "seek_id": "96393974",
+    "company": "Kingborough Council",
+    "role": "Infrastructure Engineer Stormwater",
+    "location": "Kingston, Hobart TAS",
+    "url": "https://www.seek.com.au/job/96393974",
+    "decision": "REJECT",
+    "reason": "Requires confined spaces accreditation and stormwater infrastructure experience, plus QGIS; council engineer role not aimed at graduates."
+  },
+  {
+    "seek_id": "96379045",
+    "company": "HB Group (Qld) Pty Ltd",
+    "role": "Laboratory Technician",
+    "location": "Toowoomba, Toowoomba & Darling Downs QLD",
+    "url": "https://www.seek.com.au/job/96379045",
+    "decision": "REJECT",
+    "reason": "Ongoing contract field and laboratory assistant; industry not stated and no civil testing duties named, lane not shown."
+  },
+  {
+    "seek_id": "96367923",
+    "company": "Service Stream Group",
+    "role": "Civil Engineer & Estate Appraisal Assessor",
+    "location": "Darwin NT",
+    "url": "https://www.seek.com.au/job/96367923",
+    "decision": "REJECT",
+    "reason": "Mandatory Australian citizenship and Defence security clearance."
+  },
+  {
+    "seek_id": "96359723",
+    "company": "Civmec Construction & Engineering",
+    "role": "Engineer Civil Project",
+    "location": "Wagerup, Mandurah & Peel WA",
+    "url": "https://www.seek.com.au/job/96359723",
+    "decision": "REJECT",
+    "reason": "Essential previous formwork, reinforcement and pour project experience; experienced civil engineer role."
+  },
+  {
+    "seek_id": "96359024",
+    "company": "Wormall Group",
+    "role": "Civil Engineer",
+    "location": "Osborne Park, Perth WA",
+    "url": "https://www.seek.com.au/job/96359024",
+    "decision": "REJECT",
+    "reason": "Mandatory over 3 years experience on civil subdivision projects and a current WA licence."
+  },
+  {
+    "seek_id": "96354065",
+    "company": "Colliers",
+    "role": "Civil Engineer",
+    "location": "Bokarina, Sunshine Coast QLD",
+    "url": "https://www.seek.com.au/job/96354065",
+    "decision": "REJECT",
+    "reason": "Mandatory 2 to 3 years civil engineering experience; duties include managing staff and budgets."
+  },
+  {
+    "seek_id": "96344456",
+    "company": "Excel Contracting NSW",
+    "role": "Civil Engineer",
+    "location": "Castle Hill, Sydney NSW",
+    "url": "https://www.seek.com.au/job/96344456",
+    "decision": "REJECT",
+    "reason": "Must have 1 to 2 years experience and competent Microsoft Project skills (not in facts.json)."
+  },
+  {
+    "seek_id": "96401347",
+    "company": "Shadforth",
+    "role": "Site and Project Engineers",
+    "location": "Hervey Bay, Hervey Bay & Fraser Coast QLD",
+    "url": "https://www.seek.com.au/job/96401347",
+    "decision": "REJECT",
+    "reason": "Experienced Site and Project Engineers with proven delivery of large subdivision projects, budgets and subcontractor management."
+  },
+  {
+    "seek_id": "96395553",
+    "company": "RECOR",
+    "role": "Design Draftsperson",
+    "location": "Fortitude Valley, Brisbane QLD",
+    "url": "https://www.seek.com.au/job/96395553",
+    "decision": "REJECT",
+    "reason": "Mandatory minimum 3 years Revit structural documentation; structural drafting with shop drawing review."
+  },
+  {
+    "seek_id": "96344522",
+    "company": "THE BMD GROUP",
+    "role": "Site Engineer | DIDO | Brisbane",
+    "location": "Brisbane QLD",
+    "url": "https://www.seek.com.au/job/96344522",
+    "decision": "REJECT",
+    "reason": "Mandatory minimum two years onsite on civil infrastructure projects."
+  },
+  {
+    "seek_id": "96401635",
+    "company": "SEE Group",
+    "role": "Project Engineer",
+    "location": "Currumbin, Gold Coast QLD",
+    "url": "https://www.seek.com.au/job/96401635",
+    "decision": "REJECT",
+    "reason": "Experienced Project Engineer; essential demonstrated experience as a Project or Site Engineer, airport project."
+  },
+  {
+    "seek_id": "96400254",
+    "company": "Spiire",
+    "role": "Construction Project Engineer",
+    "location": "Albury, Albury Area NSW",
+    "url": "https://www.seek.com.au/job/96400254",
+    "decision": "REJECT",
+    "reason": "2 to 6 years experience in civil construction or consultancy with construction administration; contract administration role."
+  },
+  {
+    "seek_id": "96399365",
+    "company": "Resourceful Recruitment",
+    "role": "Project Engineer - Capital Works & Maintenance | Water Infrastructure",
+    "location": "Burpengary, Brisbane QLD",
+    "url": "https://www.seek.com.au/job/96399365",
+    "decision": "REJECT",
+    "reason": "Agency role for experienced water reservoir project engineers (115-125K); not aimed at graduates."
+  },
+  {
+    "seek_id": "96368903",
+    "company": "EUROFINS REGIONAL SERVICE CENTRE ANZ PTY LTD",
+    "role": "Laboratory Technician",
+    "location": "North Hobart, Hobart TAS",
+    "url": "https://www.seek.com.au/job/96368903",
+    "decision": "REJECT",
+    "reason": "Environmental and microbiology laboratory: excluded by the technician lane."
+  },
+  {
+    "seek_id": "96366945",
+    "company": "New Plumbing Solutions",
+    "role": "Water Meter Technician ",
+    "location": "Laverton, Melbourne VIC",
+    "url": "https://www.seek.com.au/job/96366945",
+    "decision": "REJECT",
+    "reason": "Plumbing and water meter work: no lane."
+  },
+  {
+    "seek_id": "96354051",
+    "company": "Constructability Recruitment",
+    "role": "Graduate Engineer and Site Engineer | Sydney / FIFO",
+    "location": "Sydney NSW",
+    "url": "https://www.seek.com.au/job/96354051",
+    "decision": "REJECT",
+    "reason": "Repeat block: prior_outreach.json shows SEEK applications to Constructability Recruitment for this role title within 90 days."
+  },
+  {
+    "seek_id": "96390940",
+    "company": "Salesian College Chadstone",
+    "role": "Science Laboratory Technician",
+    "location": "Chadstone, Melbourne VIC",
+    "url": "https://www.seek.com.au/job/96390940",
+    "decision": "REJECT",
+    "reason": "School science laboratory role on a six-month fixed-term contract: excluded."
+  },
+  {
+    "seek_id": "96400591",
+    "company": "Hibbs & Associates Pty Ltd",
+    "role": "Laboratory Technician",
+    "location": "Cooma, Tumut, Snowy & Monaro NSW",
+    "url": "https://www.seek.com.au/job/96400591",
+    "decision": "REJECT",
+    "reason": "Fixed-term contract asbestos laboratory role needing asbestos fibre analysis experience: not full-time ongoing, outside lane."
+  },
+  {
+    "seek_id": "96400492",
+    "company": "Hibbs & Associates Pty Ltd",
+    "role": "Laboratory Technician & Asbestos Analyst",
+    "location": "Cooma, Tumut, Snowy & Monaro NSW",
+    "url": "https://www.seek.com.au/job/96400492",
+    "decision": "REJECT",
+    "reason": "Fixed-term contract asbestos analyst role needing NOA analysis experience: not full-time ongoing, outside lane."
+  },
+  {
+    "seek_id": "96398525",
+    "company": "Exact Contracting",
+    "role": "Project Engineer - FIFO",
+    "location": "Adelaide SA",
+    "url": "https://www.seek.com.au/job/96398525",
+    "decision": "REJECT",
+    "reason": "Experienced Project Engineer on FIFO roster with contract administration and financial reporting; link-out."
+  },
+  {
+    "seek_id": "96398196",
+    "company": "WesTrac",
+    "role": "Laboratory Technician",
+    "location": "South Guildford, Perth WA",
+    "url": "https://www.seek.com.au/job/96398196",
+    "decision": "REJECT",
+    "reason": "Fluid analysis (oil, coolant, fuel) laboratory needing Cert IV Laboratory Techniques and lab experience: outside lane."
+  },
+  {
+    "seek_id": "96379976",
+    "company": "Tronox",
+    "role": "Quality Laboratory Technician",
+    "location": "Bunbury, Bunbury & South West WA",
+    "url": "https://www.seek.com.au/job/96379976",
+    "decision": "REJECT",
+    "reason": "Mineral process QA lab; Cert IV Laboratory Techniques and minimum 2 years lab experience required."
+  },
+  {
+    "seek_id": "96378058",
+    "company": "Rema Tip Top Australia Pty Limited",
+    "role": "Conveyor Maintenance Technician - Entry Level",
+    "location": "Perth WA",
+    "url": "https://www.seek.com.au/job/96378058",
+    "decision": "REJECT",
+    "reason": "Casual; mechanical conveyor maintenance, no lane."
+  },
+  {
+    "seek_id": "96367268",
+    "company": "ALS Life Sciences - Hydrographics",
+    "role": "Trainee Hydrographer",
+    "location": "Rockhampton, Rockhampton & Capricorn Coast QLD",
+    "url": "https://www.seek.com.au/job/96367268",
+    "decision": "REJECT",
+    "reason": "Environmental monitoring traineeship with diploma enrolment: no lane."
+  },
+  {
+    "seek_id": "96366849",
+    "company": "Railtrain Pty Ltd",
+    "role": "Civil Engineer",
+    "location": "Perth WA",
+    "url": "https://www.seek.com.au/job/96366849",
+    "decision": "REJECT",
+    "reason": "Experienced civil engineer role (120-150K); does not welcome graduates."
+  },
+  {
+    "seek_id": "96353393",
+    "company": "SEE Group",
+    "role": "Site Engineer",
+    "location": "Mooloolaba, Sunshine Coast QLD",
+    "url": "https://www.seek.com.au/job/96353393",
+    "decision": "REJECT",
+    "reason": "Essential minimum 12 months with a civil contractor on TMR road projects, not supported by facts.json."
+  },
+  {
+    "seek_id": "96351965",
+    "company": "SEE Group",
+    "role": "Site Engineer",
+    "location": "Currumbin, Gold Coast QLD",
+    "url": "https://www.seek.com.au/job/96351965",
+    "decision": "REJECT",
+    "reason": "Experienced Site Engineer for an airport project; no graduate or junior welcome."
+  },
+  {
+    "seek_id": "96347688",
+    "company": "CMG Frames",
+    "role": "Framecad Detailer",
+    "location": "Sunshine West, Melbourne VIC",
+    "url": "https://www.seek.com.au/job/96347688",
+    "decision": "REJECT",
+    "reason": "FRAMECAD steel frame detailing: excluded drafting family."
+  },
+  {
+    "seek_id": "96346281",
+    "company": "Rob Carr Pty Ltd",
+    "role": "Draftsperson / CAD",
+    "location": "Yatala, Gold Coast QLD",
+    "url": "https://www.seek.com.au/job/96346281",
+    "decision": "REJECT",
+    "reason": "Mechanical drafting for heavy machinery in Autodesk Inventor: not in lane."
+  },
+  {
+    "seek_id": "96345253",
+    "company": "The BMD Group",
+    "role": "Site Engineer - Relocate to BNE",
+    "location": "Sydney NSW",
+    "url": "https://www.seek.com.au/job/96345253",
+    "decision": "REJECT",
+    "reason": "Mandatory minimum two years onsite on civil infrastructure projects."
+  },
+  {
+    "seek_id": "96345146",
+    "company": "The BMD Group",
+    "role": "Site Engineer - Relocate to Brisbane",
+    "location": "Melbourne VIC",
+    "url": "https://www.seek.com.au/job/96345146",
+    "decision": "REJECT",
+    "reason": "Mandatory minimum two years onsite on civil infrastructure projects."
+  },
+  {
+    "seek_id": "96394135",
+    "company": "Torrens to Darlington Alliance",
+    "role": "Project Engineer - Buildings",
+    "location": "Adelaide SA",
+    "url": "https://www.seek.com.au/job/96394135",
+    "decision": "REJECT",
+    "reason": "Minimum 6 years experience; building packages project engineer."
+  },
+  {
+    "seek_id": "96393054",
+    "company": "Evolve Scientific",
+    "role": "Laboratory Technician",
+    "location": "Werribee, Melbourne VIC",
+    "url": "https://www.seek.com.au/job/96393054",
+    "decision": "REJECT",
+    "reason": "Season casual contract laboratory role via agency: not full-time."
+  },
+  {
+    "seek_id": "96376637",
+    "company": "Nudge Foundation",
+    "role": "Graduate Opportunities | Engineering | Fremantle Ports",
+    "location": "Kwinana Beach, Perth WA",
+    "url": "https://www.seek.com.au/job/96376637",
+    "decision": "REJECT",
+    "reason": "Formal graduate program (Fremantle Ports graduate opportunities): excluded."
+  },
+  {
+    "seek_id": "96376376",
+    "company": "Tate APAC Pty Ltd",
+    "role": "BIM Designer",
+    "location": "Parramatta, Sydney NSW",
+    "url": "https://www.seek.com.au/job/96376376",
+    "decision": "REJECT",
+    "reason": "Revit product modelling for data-centre steel products in manufacturing, 2-5 years preferred: not civil drafting."
+  },
+  {
+    "seek_id": "96369645",
+    "company": "Intent Rail Pty Ltd",
+    "role": "Engineer",
+    "location": "Bathurst, Blue Mountains & Central West NSW",
+    "url": "https://www.seek.com.au/job/96369645",
+    "decision": "REJECT",
+    "reason": "Duplicate: already in the queue as seek-96369645 (Intent Rail Engineer, ASK_OWNER)."
+  },
+  {
+    "seek_id": "96368407",
+    "company": "KMH Workforce",
+    "role": "Project Engineer",
+    "location": "Perth WA",
+    "url": "https://www.seek.com.au/job/96368407",
+    "decision": "REJECT",
+    "reason": "Contract/temp experienced Project Engineer: not full-time ongoing."
+  },
+  {
+    "seek_id": "96366475",
+    "company": "Pointe Engineering",
+    "role": "Site/Project Engineer",
+    "location": "Brisbane QLD",
+    "url": "https://www.seek.com.au/job/96366475",
+    "decision": "REJECT",
+    "reason": "Experienced site/project engineer, 3-5 years, QLD TMR; does not welcome graduates."
+  },
+  {
+    "seek_id": "96356316",
+    "company": "Nacap",
+    "role": "Project Engineer/s",
+    "location": "Badgingarra, Northam & Wheatbelt WA",
+    "url": "https://www.seek.com.au/job/96356316",
+    "decision": "REJECT",
+    "reason": "Mandatory minimum 5 years as a construction engineer and citizenship, PR or unlimited working rights wording."
+  }
+]
