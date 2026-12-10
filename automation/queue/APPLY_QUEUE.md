@@ -2,9 +2,11 @@
 
 Written by `automation/scripts/queue.py render` from the files in `open/`. Do not edit by hand.
 
-## SEEK (0 open)
+## SEEK (1 open)
 
-Nothing open.
+| # | Lane | Company | Role | Location | Target | Closes | Link | Note |
+|---|---|---|---|---|---|---|---|---|
+| 1 | engineer | Shadforth | Site or Project Engineer | Bargara, Bundaberg & Wide Bay Burnett QLD | regional | 2027-01-07 (listing expiry) | [seek-96401322](https://www.seek.com.au/job/96401322) |  |
 
 ## EMAIL (0 open)
 
@@ -21,7 +23,7 @@ Nothing open.
 
 Nothing open.
 
-## Waiting on the owner (8)
+## Waiting on the owner (9)
 
 - **Stantec, Civil Cadet Drafter** (EMPLOYER_PORTAL, drafter, regional, closes not stated, `stantec-civil-cadet-drafter-3b7be9bf`): Stantec asks applicants who are not studying to explain their plans to study. He has finished the Advanced Diploma and is not enrolled. What should that field say, or is a short statement of no current study plans acceptable? Everything else is ready and the apply-anyway question is answered yes (3 Dec).
 - **Coffey Testing Pty Ltd, Construction Materials Testing Technician - Entry-Level** (EMPLOYER_PORTAL, technician, regional, closes 2026-12-13, `seek-95866662`): No standing answer for 8 form questions: Are you an Australian Citizen, Permanent Resident, or do you have a minimum two-year visa with working rights? (options: I am a Permanent Resident with permanent working rights / I am an Australian Citizen / I am not authorised to work in Australia / I have a minimum two year visa with working rights) | What is your expected hourly rate? | What is your motivation for applying for this role and where do you see yourself in the next 12 months? | How many years experience do you have in construction materials testing to relevant standards? | Where are you located in Australia? | Do you have any medical conditions or restrictions we should be aware of that might impact your ability to perform day to day tasks safely? | Are you willing to undergo a criminal history check and pre-employment medical (including Drug & Alcohol Assessment) as part of our recruitment process. (options: No / Yes) | Are you willing to work Full Time and open to Overtime and Weekends?
@@ -30,6 +32,7 @@ Nothing open.
 - **Colliers, Graduate Engineer, Civil** (EMPLOYER_PORTAL, engineer, regional, closes 2027-01-07, `seek-96355513`): Colliers Graduate Civil Engineer on the Sunshine Coast QLD is an office design and drafting role: OK to relocate to the Sunshine Coast for an office job?
 - **Fusion Network Solutions, Civil Engineering Draftsperson** (EMPLOYER_PORTAL, drafter, closes not stated, `fusion-network-solutions-civil-engineering-draftsperson-8732ac63`): Indeed sent the advert to a sign-in page after a bot check, so the advert and apply form could not be seen. Sign in to Indeed on the box browser, or skip?
 - **Fulton Hogan, Trainee Lab Technician** (EMPLOYER_PORTAL, technician, not regional, closes not stated, `fulton-hogan-trainee-lab-technician-858b2e0e`): No standing answer for 4 form questions: Address Line 1 | Suburb/Locality | State or Territory (options: Australian Capital Territory / New South Wales / Northern Territory / Queensland / South Australia / Tasmania / Victoria / Western Australia) | Postal Code
+- **Endeavour Engineering Group, Graduate Remedial Engineer** (SEEK, engineer, not regional, closes 2027-01-10, `seek-96409686`): Endeavour Engineering Graduate Remedial Engineer is office-based in Eastern Creek (Western Sydney) with site inspections of buildings; it needs a move to Sydney. OK to apply?
 - **Core Environmental Projects (Core-EP), Site Engineer** (EMAIL, engineer, not regional, closes not stated, `core-environmental-projects-co-site-engineer-16173bc8`): Held by Claude, not sent: the letter and email say the Advanced Diploma was finished in February 2026, which the owner's 19 Nov email about starting a capstone may contradict. Gmail in:anywhere: only the 17 Nov Junior Drafter email to the same address, no reply.
 
 ## Unknown whether it went (1)
