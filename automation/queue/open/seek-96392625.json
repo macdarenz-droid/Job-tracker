@@ -1,0 +1,70 @@
+{
+ "id": "seek-96392625",
+ "lane": "engineer",
+ "route": "SEEK",
+ "application_type": "ADVERTISED_VACANCY",
+ "company": "Albem Operations Pty Ltd",
+ "role": "Site Engineer - Civil",
+ "location": "Townsville, Northern QLD",
+ "url": "https://www.seek.com.au/job/96392625",
+ "seek_id": "96392625",
+ "listed_at": "2026-12-10",
+ "closes_at": "2027-01-09",
+ "closes_source": "listing_expiry",
+ "fit": 65,
+ "sponsorship_signal": "",
+ "regional": true,
+ "resume_variant": "engineer",
+ "relocation_line": "I will relocate to Townsville for this role and can start three weeks after an offer.",
+ "cover_letter_text": "Hi Albem Operations team,\n\nMy name's Marc. I graduated in February 2026 with an Advanced Diploma of Civil Construction Design, and I'd like to join you as a site engineer in North Queensland. A site-based role coordinating daily civil works and keeping ITPs and quality records up to date is the work I want to be doing.\n\nAs a field engineer in the Philippines I helped with site inspections and quality checks, prepared site and progress reports, and worked with engineers, subcontractors and suppliers to sort out site issues. I also hold a Bachelor of Science in Civil Engineering, a White Card and a driver's licence.\n\nI will relocate to Townsville for this role and can start three weeks after an offer. I have full working rights in Australia (Subclass 485 visa). Happy to chat any time.\n\nKind regards,\nMarc Darenz Masarate\n",
+ "email": {
+  "to": "",
+  "subject": "",
+  "body": "",
+  "evidence_url": ""
+ },
+ "questions": [
+  {
+   "question": "Which of the following statements best describes your right to work in Australia?",
+   "options": [],
+   "answer": "Subclass 485 Temporary Graduate visa with full working rights until December 2027.",
+   "basis": "answers.right_to_work.free_text",
+   "status": "answered"
+  },
+  {
+   "question": "What's your expected annual base salary?",
+   "options": [],
+   "answer": "65000 to 75000",
+   "basis": "answers.expected_salary.rule",
+   "status": "answered"
+  },
+  {
+   "question": "How many years' experience do you have as a Civil Site Engineer?",
+   "options": [],
+   "answer": "Less than 1 year (11 months, April 2019 to February 2020)",
+   "basis": "answers.years_of_experience.civil engineer, site engineer, project engineer, construction industry",
+   "status": "answered"
+  },
+  {
+   "question": "How much notice are you required to give your current employer?",
+   "options": [],
+   "answer": "3 weeks",
+   "basis": "answers.notice_period",
+   "status": "answered"
+  }
+ ],
+ "status": "OPEN",
+ "ask_owner": "",
+ "attempts": [],
+ "receipt": {},
+ "created_by": "Grok",
+ "created_at": "2026-12-10T21:41:48Z",
+ "source_run": "20261210T213330Z",
+ "notes": "Lane engineer: site-based civil site engineer; every requirement is worded as ideally (degree or diploma in civil engineering, previous site role) and no minimum years is stated. Site experience is Philippines 2019-2020 (field engineer, project-in-charge). Fit 65 (50 + 15 duty overlap: site coordination, inspections, ITPs and quality records, drawings). Townsville is regional QLD, outside daily travel of Melton. Advert also gives an email address for applications; SEEK apply is used, one channel only.",
+ "advert_pay": "not stated",
+ "verify_before_submit": [
+  "Confirm the SEEK advert is still open, still Site Engineer - Civil at Albem Operations (Townsville, full time) and that SEEK's own apply button is used",
+  "Years as a Civil Site Engineer: lowest option the facts support (less than 1 year), never more",
+  "Do not claim set-out or survey instrument work"
+ ]
+}
