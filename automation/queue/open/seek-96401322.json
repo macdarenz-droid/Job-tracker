@@ -1,0 +1,55 @@
+{
+ "id": "seek-96401322",
+ "lane": "engineer",
+ "route": "SEEK",
+ "application_type": "ADVERTISED_VACANCY",
+ "company": "Shadforth",
+ "role": "Site or Project Engineer",
+ "location": "Bargara, Bundaberg & Wide Bay Burnett QLD",
+ "url": "https://www.seek.com.au/job/96401322",
+ "seek_id": "96401322",
+ "listed_at": "2026-12-10",
+ "closes_at": "2027-01-07",
+ "closes_source": "listing_expiry",
+ "fit": 65,
+ "sponsorship_signal": "",
+ "regional": true,
+ "resume_variant": "engineer",
+ "relocation_line": "I will relocate to the Bundaberg region for this role and can start three weeks after an offer.",
+ "cover_letter_text": "Hi Shadforth team,\n\nMy name's Marc. I graduated in February 2026 with an Advanced Diploma of Civil Construction Design, and I'd like to join you as a site or project engineer in Bargara. Helping deliver your first projects in the Bundaberg region, alongside experienced project managers and site teams, is the kind of start I'm looking for.\n\nOn residential subdivision finishing works in the Philippines I was the field engineer, helping with inspections and quality checks and preparing site, material and progress reports. Before that I coordinated 10 to 15 workers a day on a community hall renovation and checked the work against the drawings.\n\nI will relocate to the Bundaberg region for this role and can start three weeks after an offer. I have full working rights in Australia (Subclass 485 visa). Happy to chat any time.\n\nKind regards,\nMarc Darenz Masarate\n",
+ "email": {
+  "to": "",
+  "subject": "",
+  "body": "",
+  "evidence_url": ""
+ },
+ "questions": [
+  {
+   "question": "Which of the following statements best describes your right to work in Australia?",
+   "options": [],
+   "answer": "Subclass 485 Temporary Graduate visa with full working rights until December 2027.",
+   "basis": "answers.right_to_work.free_text",
+   "status": "answered"
+  },
+  {
+   "question": "What’s your expected Annual Base Salary?",
+   "options": [],
+   "answer": "65000 to 75000",
+   "basis": "answers.expected_salary.rule",
+   "status": "answered"
+  }
+ ],
+ "status": "OPEN",
+ "ask_owner": "",
+ "attempts": [],
+ "receipt": {},
+ "created_by": "Grok",
+ "created_at": "2026-12-10T21:42:08Z",
+ "source_run": "20261210T213330Z",
+ "notes": "Lane engineer: site/project engineer on two 2-10M civil projects; degree is preferred, no minimum years stated; previous experience on civil infrastructure or subdivision projects is asked (Philippines subdivision finishing works 2019-2020). Fit 65 (50 + 15 duty overlap: daily coordination, ITPs and QA records, reporting). Bargara is regional QLD, outside daily travel of Melton; advert offers relocation assistance.",
+ "advert_pay": "not stated",
+ "verify_before_submit": [
+  "Confirm the SEEK advert is still open, still Site or Project Engineer at Shadforth (Bargara, full time) and that SEEK's own apply button is used",
+  "Do not call the subdivision finishing works civil infrastructure"
+ ]
+}
