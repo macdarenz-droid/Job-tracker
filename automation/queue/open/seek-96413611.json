@@ -24,14 +24,21 @@
   "evidence_url": ""
  },
  "questions": [],
- "status": "OPEN",
- "ask_owner": "",
+ "status": "ASK_OWNER",
+ "ask_owner": "Wellington Shire Council portal stops at a Pulse Software login page asking for an email to continue; needs owner sign-in before checking the form and Key Selection Criteria",
  "attempts": [
   {
    "at": "2026-12-11T21:35:29Z",
    "by": "Grok",
    "result": "started",
    "note": "",
+   "run": "20261211T212929Z"
+  },
+  {
+   "at": "2026-12-11T21:37:14Z",
+   "by": "Grok",
+   "result": "asked_owner",
+   "note": "Wellington Shire Council portal stops at a Pulse Software login page asking for an email to continue; needs owner sign-in before checking the form and Key Selection Criteria",
    "run": "20261211T212929Z"
   }
  ],
