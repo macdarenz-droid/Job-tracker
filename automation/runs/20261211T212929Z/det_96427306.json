@@ -1,0 +1,17 @@
+Traceback (most recent call last):
+  File "/workspace/repos/Job-tracker/automation/scripts/seek.py", line 364, in <module>
+    main()
+    ~~~~^^
+  File "/workspace/repos/Job-tracker/automation/scripts/seek.py", line 351, in main
+    print(json.dumps(details(a.job_id), indent=1, ensure_ascii=False))
+                     ~~~~~~~^^^^^^^^^^
+  File "/workspace/repos/Job-tracker/automation/scripts/seek.py", line 201, in details
+    status, body = http(SEEK['graphql_url'], data=payload, headers={'Content-Type': 'application/json'})
+                   ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/repos/Job-tracker/automation/scripts/common.py", line 60, in http
+    content = r.read()
+  File "/usr/lib/python3.13/http/client.py", line 500, in read
+    s = self._safe_read(self.length)
+  File "/usr/lib/python3.13/http/client.py", line 652, in _safe_read
+    raise IncompleteRead(data, amt - len(data))
+http.client.IncompleteRead: IncompleteRead(473 bytes read, 2889 more expected)

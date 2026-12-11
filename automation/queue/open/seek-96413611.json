@@ -1,0 +1,42 @@
+{
+ "id": "seek-96413611",
+ "lane": "technician",
+ "route": "EMPLOYER_PORTAL",
+ "application_type": "ADVERTISED_VACANCY",
+ "company": "Wellington Shire Council",
+ "role": "Drainage Technical Officer",
+ "location": "Sale, Bairnsdale & Gippsland VIC",
+ "url": "https://www.seek.com.au/job/96413611",
+ "seek_id": "96413611",
+ "listed_at": "2026-12-11",
+ "closes_at": "2027-01-10T23:59",
+ "closes_source": "advert",
+ "fit": 85,
+ "sponsorship_signal": "",
+ "regional": true,
+ "resume_variant": "technician",
+ "relocation_line": "I will relocate to Sale for this role and can start three weeks after an offer.",
+ "cover_letter_text": "Hi,\n\nMy name's Marc. I finished an Advanced Diploma of Civil Construction Design in February 2026. Your new Drainage Technical Officer role caught my eye because it covers the whole drainage job, from organising CCTV inspections to scoping works ready for the design team.\n\nIn the diploma I designed stormwater drainage, road geometry and earthworks in AutoCAD and Civil 3D, and lodged Before You Dig Australia enquiries so the designs worked around existing services. On site in the Philippines I did inspections and quality checks, coordinated 10 to 15 workers each day and kept clients up to date on progress. I also work in customer service now, so I'm used to helping members of the public.\n\nI will relocate to Sale for this role and can start three weeks after an offer. I have a full Victorian driver's licence, a White Card and full working rights in Australia (Subclass 485 visa). Happy to chat any time.\n\nKind regards,\nMarc Darenz Masarate\n",
+ "email": {
+  "to": "",
+  "subject": "",
+  "body": "",
+  "evidence_url": ""
+ },
+ "questions": [],
+ "status": "OPEN",
+ "ask_owner": "",
+ "attempts": [],
+ "receipt": {},
+ "created_by": "Grok",
+ "created_at": "2026-12-11T21:34:24Z",
+ "source_run": "20261211T212929Z",
+ "notes": "Brand-new permanent full-time Band 6 role in Sale, Gippsland (regional VIC). Formal engineering qualifications not essential; training in stormwater provided. Needs a current Victorian driver licence and a White Card (both held). Duties: CCTV drainage inspection program, drainage investigations, overseeing repair contractors, customer requests, scoping works for design. Advert closes 10 Jan 2027 11:59pm. Fit 85 (regional VIC, entry-friendly, stormwater drainage study matches duties).",
+ "advert_pay": "$95,247.88 - $103,675.52 yearly, plus super",
+ "verify_before_submit": [
+  "Confirm the advert is still open and still a permanent full-time Drainage Technical Officer role in Sale VIC (Position No. 1057)",
+  "SEEK apply links out to the Wellington Shire Council careers portal; apply there, not by email",
+  "The advert says applications must address the Key Selection Criteria: if the portal requires a separate KSC response or document the pack lacks, mark ask instead of submitting",
+  "An account, if needed, is created only with the owner's own email address"
+ ]
+}
