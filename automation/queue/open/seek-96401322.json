@@ -41,12 +41,20 @@
  ],
  "status": "OPEN",
  "ask_owner": "",
- "attempts": [],
+ "attempts": [
+  {
+   "at": "2026-12-11T01:33:54Z",
+   "by": "Grok",
+   "result": "started",
+   "note": "",
+   "run": "20261211T013301Z"
+  }
+ ],
  "receipt": {},
  "created_by": "Grok",
  "created_at": "2026-12-10T21:42:08Z",
  "source_run": "20261210T213330Z",
- "notes": "Lane engineer: site/project engineer on two 2-10M civil projects; degree is preferred, no minimum years stated; previous experience on civil infrastructure or subdivision projects is asked (Philippines subdivision finishing works 2019-2020). Fit 65 (50 + 15 duty overlap: daily coordination, ITPs and QA records, reporting). Bargara is regional QLD, outside daily travel of Melton; advert offers relocation assistance.",
+ "notes": "Lane engineer: site/project engineer on two 2-10M civil projects; degree is preferred, no minimum years stated; previous experience on civil infrastructure or subdivision projects is asked (Philippines subdivision finishing works 2019-2020). Fit 65 (50 + 15 duty overlap: daily coordination, ITPs and QA records, reporting). Bargara is regional QLD, outside daily travel of Melton; advert offers relocation assistance.\nEarlier application at this employer, for another role or outside the repeat block: prior_outreach.json (Civil Site and Project Engineers, 2026-10-07).",
  "advert_pay": "not stated",
  "verify_before_submit": [
   "Confirm the SEEK advert is still open, still Site or Project Engineer at Shadforth (Bargara, full time) and that SEEK's own apply button is used",
