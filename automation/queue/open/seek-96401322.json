@@ -39,14 +39,21 @@
    "status": "answered"
   }
  ],
- "status": "OPEN",
- "ask_owner": "",
+ "status": "ASK_OWNER",
+ "ask_owner": "The SEEK salary dropdown only offers bands from one hundred and forty thousand dollars upward, with no free text and nothing in his usual band. Pick the lowest band, or skip?",
  "attempts": [
   {
    "at": "2026-12-11T01:33:54Z",
    "by": "Grok",
    "result": "started",
    "note": "",
+   "run": "20261211T013301Z"
+  },
+  {
+   "at": "2026-12-11T01:35:28Z",
+   "by": "Grok",
+   "result": "asked_owner",
+   "note": "The SEEK salary dropdown only offers bands from one hundred and forty thousand dollars upward, with no free text and nothing in his usual band. Pick the lowest band, or skip?",
    "run": "20261211T013301Z"
   }
  ],
