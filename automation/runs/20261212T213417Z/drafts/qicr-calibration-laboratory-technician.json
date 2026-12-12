@@ -1,0 +1,41 @@
+{
+  "lane": "technician",
+  "route": "SEEK",
+  "company": "QICR",
+  "role": "Calibration Laboratory Technician",
+  "url": "https://www.seek.com.au/job/96395002",
+  "seek_id": "96395002",
+  "location": "Roma QLD",
+  "listed_at": "2026-12-10",
+  "closes_at": "2027-01-09",
+  "closes_source": "listing_expiry",
+  "advert_pay": "$80,000–$85,000 + Superannuation",
+  "fit": 85,
+  "resume_variant": "technician",
+  "relocation_line": "Roma QLD",
+  "application_type": "ADVERTISED_VACANCY",
+  "sponsorship_signal": "",
+  "advert_text": "Calibration Laboratory Technician\nQICR | Roma, Queensland\nFull-time | Monday to Friday | 7:00am–3:00pm\n$80,000–$85,000 + Superannuation\nAbout QICR\nQICR is a specialist calibration and testing business based in Roma, Queensland. Operating a NATA-accredited laboratory, we provide calibration, testing and certification services to customers across the oil and gas, industrial and agricultural sectors.\nWe're looking for a reliable, organised and detail-focused Calibration Laboratory Technician to join our team.\nThis is a varied role combining hands-on technical work, customer service and laboratory administration.\nWhether you're an experienced technician or someone with strong organisational and technical aptitude looking to develop new skills, we'd like to hear from you.\nPrevious calibration experience is not essential, with full training provided to the right applicant.\nAbout the role\nWorking from our Roma laboratory, you'll be involved in the day-to-day delivery of our calibration and testing services.\nYour responsibilities will include:\n- Calibrating pressure gauges, torque wrenches and other test equipment in accordance with documented procedures.\n- Assisting with the testing and setting of pressure safety and relief valves (PSVs, PRVs and VRVs).\n- Servicing, bump testing and calibrating portable gas detectors, with specialised training provided.\n- Accurately recording test results and preparing calibration certificates and service reports.\n- Receiving, registering, tracking and dispatching customer equipment.\n- Responding to customer enquiries, preparing quotes and providing updates on job progress.\n- Assisting with invoicing, stock control and general laboratory administration.\n- Maintaining a clean, safe and organised laboratory in accordance with quality procedures.\nYou'll work with specialised testing equipment and software while developing your understanding of measurement accuracy, calibration standards and quality systems.\nAbout you\nWe're looking for someone who takes pride in their work, enjoys learning and understands the importance of accuracy and attention to detail.\nTo succeed in this role, you'll need:\n- Excellent attention to detail – you notice when numbers, measurements, serial numbers or dates don't match.\n- Confident computer skills – you're comfortable using email, Microsoft Word, Excel and learning new systems.\n- Accuracy and consistency – you can maintain complete records and follow documented procedures without taking shortcuts.\n- Good organisational skills – you can manage multiple jobs, prioritise workloads and meet customer turnaround times.\n- Clear communication skills – you're professional and friendly when dealing with customers by phone and email.\n- Basic numeracy – you're comfortable working with measurements, units, readings and tolerances.\n- Reliability and initiative – you're punctual, dependable and comfortable working independently or as part of a small team.\n- A willingness to learn – you're interested in developing specialised technical skills and taking on new responsibilities.\nDesirable experience\nWhile not essential, experience in any of the following areas would be highly regarded:\n- Oil and gas industry operations, equipment or services.\n- Calibration, instrumentation or laboratory testing.\n- Mechanical trades, workshop operations or equipment servicing.\n- Quality assurance, inspection or working within documented quality management systems.\n- Technical administration, equipment tracking or service coordination.\nA current driver's licence is preferred.\nYou don't need previous calibration experience to apply. We value attention to detail, a positive attitude and a willingness to learn just as highly as existing technical experience.\nWhat we offer\n- Competitive salary of $80,000–$85,000 + superannuation, depending on skills and experience.\n- Monday to Friday, 7:00am–3:00pm, with no weekend work.\n- Permanent, full-time employment based in Roma.\n- Comprehensive on-the-job training in calibration methods, testing equipment and laboratory procedures.\n- Opportunities for further technical training and professional development.\n- A varied position combining practical technical work, problem-solving and administration.\n- A supportive, small-team working environment.\n- The opportunity to develop valuable specialist skills in an established local business.\nApply now\nIf you're organised, reliable and enjoy work where accuracy matters, we'd love to hear from you.\nApply through SEEK with your resume and a brief introduction outlining your relevant experience and why you're interested in the role.\nExperienced technicians and applicants looking to enter the calibration industry are both encouraged to apply.",
+  "questions": [
+    {
+      "question": "Which of the following statements best describes your right to work in Australia?"
+    },
+    {
+      "question": "What's your expected annual base salary?"
+    },
+    {
+      "question": "How many years' experience do you have as a laboratory technician?"
+    },
+    {
+      "question": "How much notice are you required to give your current employer?"
+    }
+  ],
+  "cover_letter_text": "Hi QICR team,\n\nMy name's Marc. I graduated in February 2026 with an Advanced Diploma of Civil Construction Design, and I'd like to start out as a calibration laboratory technician. Your advert says you'll train someone who cares about accuracy, and that's what made me want to apply.\n\nOn building sites in the Philippines I did site inspections and quality checks, and I kept the progress records. I also checked the work against the project requirements, and I'm comfortable with Microsoft Office. These days I work at a bp service station in Melbourne, so looking after customers is part of my routine.\n\nI can move to Roma and start three weeks after an offer. I have full working rights in Australia (Subclass 485 visa). Happy to chat any time.\n\nKind regards,\nMarc Darenz Masarate\n",
+  "verify_before_submit": [
+    "Confirm the SEEK advert is still open and still Calibration Laboratory Technician at QICR in Roma, full time permanent, with SEEK's own apply button",
+    "Do not claim paid laboratory or calibration years",
+    "Salary if asked: advert states $80,000–$85,000 + super; give what queue.py answer prints"
+  ],
+  "notes": "SEEK advertiser shown as Coho Resources; advert body names the employer QICR (NATA lab, Roma). Lane technician: calibration and testing, records, certificates, customer enquiries; previous calibration experience not essential, full training provided. Driver licence preferred only. No mandatory bar. Fit 85 (50 + 25 training provided + 10 duty overlap). Roma is regional QLD, relocation needed. All four SEEK questions answerable from facts.",
+  "source_run": "20261212T213417Z"
+}

@@ -1,0 +1,70 @@
+{
+ "id": "seek-96395002",
+ "lane": "technician",
+ "route": "SEEK",
+ "application_type": "ADVERTISED_VACANCY",
+ "company": "QICR",
+ "role": "Calibration Laboratory Technician",
+ "location": "Roma QLD",
+ "url": "https://www.seek.com.au/job/96395002",
+ "seek_id": "96395002",
+ "listed_at": "2026-12-10",
+ "closes_at": "2027-01-09",
+ "closes_source": "listing_expiry",
+ "fit": 85,
+ "sponsorship_signal": "",
+ "regional": true,
+ "resume_variant": "technician",
+ "relocation_line": "Roma QLD",
+ "cover_letter_text": "Hi QICR team,\n\nMy name's Marc. I graduated in February 2026 with an Advanced Diploma of Civil Construction Design, and I'd like to start out as a calibration laboratory technician. Your advert says you'll train someone who cares about accuracy, and that's what made me want to apply.\n\nOn building sites in the Philippines I did site inspections and quality checks, and I kept the progress records. I also checked the work against the project requirements, and I'm comfortable with Microsoft Office. These days I work at a bp service station in Melbourne, so looking after customers is part of my routine.\n\nI can move to Roma and start three weeks after an offer. I have full working rights in Australia (Subclass 485 visa). Happy to chat any time.\n\nKind regards,\nMarc Darenz Masarate\n",
+ "email": {
+  "to": "",
+  "subject": "",
+  "body": "",
+  "evidence_url": ""
+ },
+ "questions": [
+  {
+   "question": "Which of the following statements best describes your right to work in Australia?",
+   "options": [],
+   "answer": "Subclass 485 Temporary Graduate visa with full working rights until December 2027.",
+   "basis": "answers.right_to_work.free_text",
+   "status": "answered"
+  },
+  {
+   "question": "What's your expected annual base salary?",
+   "options": [],
+   "answer": "80000",
+   "basis": "answers.expected_salary.rule",
+   "status": "answered"
+  },
+  {
+   "question": "How many years' experience do you have as a laboratory technician?",
+   "options": [],
+   "answer": "None: no paid role of this kind",
+   "basis": "answers.years_of_experience.laboratory, materials testing, technician, estimator, project coordinator, project management, any other role",
+   "status": "answered"
+  },
+  {
+   "question": "How much notice are you required to give your current employer?",
+   "options": [],
+   "answer": "3 weeks",
+   "basis": "answers.notice_period",
+   "status": "answered"
+  }
+ ],
+ "status": "OPEN",
+ "ask_owner": "",
+ "attempts": [],
+ "receipt": {},
+ "created_by": "Grok",
+ "created_at": "2026-12-12T21:40:12Z",
+ "source_run": "20261212T213417Z",
+ "notes": "SEEK advertiser shown as Coho Resources; advert body names the employer QICR (NATA lab, Roma). Lane technician: calibration and testing, records, certificates, customer enquiries; previous calibration experience not essential, full training provided. Driver licence preferred only. No mandatory bar. Fit 85 (50 + 25 training provided + 10 duty overlap). Roma is regional QLD, relocation needed. All four SEEK questions answerable from facts.",
+ "advert_pay": "$80,000–$85,000 + Superannuation",
+ "verify_before_submit": [
+  "Confirm the SEEK advert is still open and still Calibration Laboratory Technician at QICR in Roma, full time permanent, with SEEK's own apply button",
+  "Do not claim paid laboratory or calibration years",
+  "Salary if asked: advert states $80,000–$85,000 + super; give what queue.py answer prints"
+ ]
+}
