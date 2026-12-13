@@ -1,0 +1,50 @@
+[
+  {
+    "seek_id": "96444137",
+    "company": "Convil Group Pty Ltd",
+    "role": "Graduate Civil Engineer",
+    "reason": "repeat block: same employer and role applied 20 Sep 2026 per prior_outreach.json, inside 90 days"
+  },
+  {
+    "seek_id": "96444130",
+    "company": "Convil Group Pty Ltd",
+    "role": "Civil Site Engineer",
+    "reason": "interstate applicants not considered; site engineer experience expected"
+  },
+  {
+    "seek_id": "96427306",
+    "company": "LS Surveyors PTY LTD",
+    "role": "Civil Engineer",
+    "reason": "12 months professional experience on major projects and 12d, HEC-RAS, ETABS, Prokon proficiency required"
+  },
+  {
+    "seek_id": "96415430",
+    "company": "Tweed Shire Council",
+    "role": "Laboratory Technician",
+    "reason": "no lane: chemistry and microbiology water lab, needs lab science qualification"
+  },
+  {
+    "seek_id": "96416707",
+    "company": "Ipswich City Council",
+    "role": "Technical Officer (Traffic)",
+    "reason": "requires experience in traffic engineering investigations and surveys, which he lacks"
+  },
+  {
+    "seek_id": "96414000",
+    "company": "Gamuda Engineering",
+    "role": "Engineers - EOI",
+    "reason": "EOI for experienced engineers with QLD TMR project experience"
+  },
+  {
+    "seek_id": "96413563",
+    "company": "Torres Strait Island Regional Council",
+    "role": "Engineering Officer - Dauan Island",
+    "reason": "no lane: maintenance and plant operation, community-based role"
+  },
+  {
+    "seek_id": "other",
+    "company": "remaining 51 sweep results",
+    "role": "various",
+    "reason": "casual, part time or contract; experienced project or site engineer roles; or no lane (lab science, trades, maintenance, valuers, commissioning)"
+  }
+]
