@@ -161,8 +161,8 @@
    "status": "unanswered"
   }
  ],
- "status": "ASK_OWNER",
- "ask_owner": "No standing answer for 8 form questions: Are you an Australian Citizen, Permanent Resident, or do you have a minimum two-year visa with working rights? (options: I am a Permanent Resident with permanent working rights / I am an Australian Citizen / I am not authorised to work in Australia / I have a minimum two year visa with working rights) | What is your expected hourly rate? | What is your motivation for applying for this role and where do you see yourself in the next 12 months? | How many years experience do you have in construction materials testing to relevant standards? | Where are you located in Australia? | Do you have any medical conditions or restrictions we should be aware of that might impact your ability to perform day to day tasks safely? | Are you willing to undergo a criminal history check and pre-employment medical (including Drug & Alcohol Assessment) as part of our recruitment process. (options: No / Yes) | Are you willing to work Full Time and open to Overtime and Weekends?",
+ "status": "EXPIRED",
+ "ask_owner": "",
  "attempts": [
   {
    "at": "2026-11-25T02:16:45Z",
@@ -176,6 +176,12 @@
    "by": "Grok",
    "result": "asked_owner",
    "note": "form question with no standing answer: Are you an Australian Citizen, Permanent Resident, or do you have a minimum two-year visa with working rights?"
+  },
+  {
+   "at": "2026-12-13T21:32:45Z",
+   "by": "queue.py expire",
+   "result": "expired",
+   "note": "closed 2026-12-13 (listing_expiry), never submitted"
   }
  ],
  "receipt": {},
