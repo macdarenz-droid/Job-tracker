@@ -26,7 +26,15 @@
  "questions": [],
  "status": "OPEN",
  "ask_owner": "",
- "attempts": [],
+ "attempts": [
+  {
+   "at": "2026-12-13T21:38:06Z",
+   "by": "Grok",
+   "result": "started",
+   "note": "",
+   "run": "20261213T213241Z"
+  }
+ ],
  "receipt": {},
  "created_by": "Grok",
  "created_at": "2026-12-13T21:37:00Z",
