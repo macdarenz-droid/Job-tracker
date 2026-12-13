@@ -82,6 +82,14 @@
  "source_run": "20261125T212911Z",
  "notes": "Entry-level trainee CMT at the Vasse laboratory, with on-the-job training and a period of training in Perth. No previous laboratory experience required. Manual licence preferred only. White Card advantageous only. The advert asks for an immediate start; notice period is three weeks.",
  "advert_pay": "not stated",
+ "outcomes": [
+  {
+   "kind": "rejected",
+   "at": "2026-12-13",
+   "by": "Grok",
+   "note": "SEEK update said the application is unlikely to progress"
+  }
+ ],
  "verify_before_submit": [
   "Confirm the advert is still open and still a full-time trainee laboratory technician role in Vasse",
   "A manual driver's licence is preferred only; do not claim a manual licence (automatic only)",
