@@ -23,15 +23,131 @@
   "body": "",
   "evidence_url": ""
  },
- "questions": [],
- "status": "OPEN",
- "ask_owner": "",
+ "questions": [
+  {
+   "question": "What are your working rights for Australia?",
+   "options": [
+    "Australian Citizen",
+    "Australian Permanent Resident",
+    "New Zealand Citizen",
+    "Temporary Visa with Australian work entitlements",
+    "Requires Working Visa Sponsorship"
+   ],
+   "answer": "",
+   "basis": "answers.right_to_work.choose",
+   "status": "unanswered"
+  },
+  {
+   "question": "Expected salary:",
+   "options": [],
+   "answer": "65000 to 75000",
+   "basis": "answers.expected_salary.rule",
+   "status": "answered"
+  },
+  {
+   "question": "Current salary:",
+   "options": [],
+   "answer": "",
+   "basis": "answers.expected_salary.rule",
+   "status": "unanswered"
+  },
+  {
+   "question": "Commencement:",
+   "options": [
+    "Available after a certain date",
+    "Available after notice is given to current employer",
+    "Available immediately",
+    "Currently unavailable for employment"
+   ],
+   "answer": "",
+   "basis": "",
+   "status": "unanswered"
+  },
+  {
+   "question": "I am willing to fly in/fly out of major cities:",
+   "options": [
+    "Yes",
+    "No"
+   ],
+   "answer": "",
+   "basis": "",
+   "status": "unanswered"
+  },
+  {
+   "question": "I am willing to fly in/fly out of regional centres:",
+   "options": [
+    "Yes",
+    "No"
+   ],
+   "answer": "",
+   "basis": "",
+   "status": "unanswered"
+  },
+  {
+   "question": "I am willing to relocate nationally:",
+   "options": [
+    "Yes",
+    "No"
+   ],
+   "answer": "",
+   "basis": "answers.willing_to_relocate",
+   "status": "unanswered"
+  },
+  {
+   "question": "I am willing to relocate internationally:",
+   "options": [
+    "Yes",
+    "No"
+   ],
+   "answer": "",
+   "basis": "answers.willing_to_relocate",
+   "status": "unanswered"
+  },
+  {
+   "question": "Work preference:",
+   "options": [
+    "Any",
+    "Permanent",
+    "Temporary/Contract"
+   ],
+   "answer": "",
+   "basis": "",
+   "status": "unanswered"
+  },
+  {
+   "question": "Availability:",
+   "options": [
+    "Full time",
+    "Part-time",
+    "Casual",
+    "Job share"
+   ],
+   "answer": "",
+   "basis": "",
+   "status": "unanswered"
+  }
+ ],
+ "status": "ASK_OWNER",
+ "ask_owner": "Laing O Rourke portal asks working rights with options citizen, permanent resident, NZ citizen, temporary visa with Australian work entitlements, or requires sponsorship; confirm the temporary visa option; also confirm keeping his saved portal profile answers for fly in fly out, relocation, availability and current salary",
  "attempts": [
   {
    "at": "2026-12-13T21:38:06Z",
    "by": "Grok",
    "result": "started",
    "note": "",
+   "run": "20261213T213241Z"
+  },
+  {
+   "at": "2026-12-13T21:41:57Z",
+   "by": "Grok",
+   "result": "asked_owner",
+   "note": "form question with no standing answer: What are your working rights for Australia?"
+  },
+  {
+   "at": "2026-12-13T21:42:06Z",
+   "by": "Grok",
+   "result": "asked_owner",
+   "note": "Laing O Rourke portal asks working rights with options citizen, permanent resident, NZ citizen, temporary visa with Australian work entitlements, or requires sponsorship; confirm the temporary visa option; also confirm keeping his saved portal profile answers for fly in fly out, relocation, availability and current salary",
    "run": "20261213T213241Z"
   }
  ],
