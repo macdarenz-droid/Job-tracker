@@ -1,0 +1,69 @@
+{
+ "id": "seek-96455422",
+ "lane": "technician",
+ "route": "SEEK",
+ "application_type": "ADVERTISED_VACANCY",
+ "company": "Structerre Consulting Engineers",
+ "role": "Trainee Construction Materials Technician",
+ "location": "Malaga, Perth WA",
+ "url": "https://www.seek.com.au/job/96455422",
+ "seek_id": "96455422",
+ "listed_at": "2026-12-14",
+ "closes_at": "2026-12-30",
+ "closes_source": "listing_expiry",
+ "fit": 95,
+ "sponsorship_signal": "",
+ "regional": true,
+ "resume_variant": "technician",
+ "relocation_line": "I will relocate to Perth for this role and can start three weeks after an offer.",
+ "cover_letter_text": "Hi Structerre team,\n\nMy name's Marc. I finished an Advanced Diploma of Civil Construction Design in February 2026, and I'd like to start out in construction materials testing. Your trainee role caught my eye because it starts in the lab with soil testing and can grow into fieldwork later on.\n\nIn the diploma I designed earthworks and road pavements and covered standards like AS 1289 and AS 1726. Before that, on building sites in the Philippines, I did inspections and quality checks and kept daily progress records. These days I work at a bp service station in Melbourne.\n\nI will relocate to Perth for this role and can start three weeks after an offer. I have a full Victorian driver's licence and full working rights in Australia (Subclass 485 visa). Happy to chat any time.\n\nKind regards,\nMarc Darenz Masarate\n",
+ "email": {
+  "to": "",
+  "subject": "",
+  "body": "",
+  "evidence_url": ""
+ },
+ "questions": [
+  {
+   "question": "Which of the following statements best describes your right to work in Australia?",
+   "options": [],
+   "answer": "Subclass 485 Temporary Graduate visa with full working rights until December 2027.",
+   "basis": "answers.right_to_work.free_text",
+   "status": "answered"
+  },
+  {
+   "question": "What's your expected annual base salary?",
+   "options": [],
+   "answer": "65000 to 75000",
+   "basis": "answers.expected_salary.rule",
+   "status": "answered"
+  },
+  {
+   "question": "How much notice are you required to give your current employer?",
+   "options": [],
+   "answer": "3 weeks",
+   "basis": "answers.notice_period",
+   "status": "answered"
+  },
+  {
+   "question": "Do you have a current Australian driver's licence?",
+   "options": [],
+   "answer": "Yes",
+   "basis": "answers.drivers_licence",
+   "status": "answered"
+  }
+ ],
+ "status": "OPEN",
+ "ask_owner": "",
+ "attempts": [],
+ "receipt": {},
+ "created_by": "Grok",
+ "created_at": "2026-12-14T21:33:29Z",
+ "source_run": "20261214T212832Z",
+ "notes": "Full-time Mon to Fri on-site trainee role in the geotechnical lab, no experience required, training provided. Needs a current C class licence (full Victorian licence held). Duties: soil lab testing, recording results, equipment upkeep, later fieldwork. Fit 95 (technician lane, entry level, testing duties). Listing ends 30 Dec 2026.",
+ "advert_pay": "not stated",
+ "verify_before_submit": [
+  "Confirm the advert is still open and still a full-time Trainee Construction Materials Technician role in Malaga WA",
+  "Apply is SEEK's own; if it links out, mark linkout"
+ ]
+}
