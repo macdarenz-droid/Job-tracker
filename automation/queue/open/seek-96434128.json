@@ -1,0 +1,90 @@
+{
+ "id": "seek-96434128",
+ "lane": "engineer",
+ "route": "SEEK",
+ "application_type": "ADVERTISED_VACANCY",
+ "company": "Ironbuilt Infrastructure Pty Ltd",
+ "role": "Graduate Engineer",
+ "location": "Wollongong, Wollongong, Illawarra & South Coast NSW",
+ "url": "https://www.seek.com.au/job/96434128",
+ "seek_id": "96434128",
+ "listed_at": "2026-12-15",
+ "closes_at": "2027-01-14",
+ "closes_source": "listing_expiry",
+ "fit": 78,
+ "sponsorship_signal": "",
+ "regional": true,
+ "resume_variant": "engineer",
+ "relocation_line": "I will relocate to Wollongong for this role and can start three weeks after an offer.",
+ "cover_letter_text": "Hi Ironbuilt team,\n\nMy name's Marc. I graduated with a Bachelor of Science in Civil Engineering in 2019 and finished an Advanced Diploma of Civil Construction Design in February 2026. I'd like to start as a graduate engineer, and your Wollongong role stood out because it covers both design support and site inspections.\n\nDuring the diploma I prepared and reviewed drawings in AutoCAD, Civil 3D and Revit and did hand calculations as part of the coursework. Before that, on building sites in the Philippines, I carried out site inspections and quality checks and wrote progress reports.\n\nI will relocate to Wollongong for this role and can start three weeks after an offer. I have full working rights in Australia (Subclass 485 visa). Happy to chat any time.\n\nKind regards,\nMarc Darenz Masarate\n",
+ "email": {
+  "to": "",
+  "subject": "",
+  "body": "",
+  "evidence_url": ""
+ },
+ "questions": [
+  {
+   "question": "Which of the following statements best describes your right to work in Australia?",
+   "options": [],
+   "answer": "Subclass 485 Temporary Graduate visa with full working rights until December 2027.",
+   "basis": "answers.right_to_work.free_text",
+   "status": "answered"
+  },
+  {
+   "question": "How many years' experience do you have as a site engineer?",
+   "options": [],
+   "answer": "Less than 1 year (11 months, April 2019 to February 2020)",
+   "basis": "answers.years_of_experience.civil engineer, site engineer, project engineer, construction industry",
+   "status": "answered"
+  },
+  {
+   "question": "Do you hold a Construction Induction Safety certificate (White Card)?",
+   "options": [],
+   "answer": "Yes",
+   "basis": "answers.white_card",
+   "status": "answered"
+  },
+  {
+   "question": "Do you have a current Australian driver's licence?",
+   "options": [],
+   "answer": "Yes",
+   "basis": "answers.drivers_licence",
+   "status": "answered"
+  },
+  {
+   "question": "Do you have experience working on civil infrastructure projects?",
+   "options": [],
+   "answer": "",
+   "basis": "answers.experience_yes_no.civil infrastructure projects",
+   "status": "unanswered"
+  },
+  {
+   "question": "Which of the following Microsoft Office products are you experienced with?",
+   "options": [],
+   "answer": "Word, Excel, Outlook",
+   "basis": "answers.owner_answers",
+   "status": "answered"
+  },
+  {
+   "question": "Do you have experience using Microsoft Word?",
+   "options": [],
+   "answer": "",
+   "basis": "answers.software.Microsoft Office",
+   "status": "unanswered"
+  }
+ ],
+ "status": "ASK_OWNER",
+ "ask_owner": "The Ironbuilt Graduate Engineer form asks whether he has experience working on civil infrastructure projects, and whether he has experience using Microsoft Word, and neither has a standing answer. Also, it is an office role in Wollongong NSW that needs a move. OK to apply?",
+ "attempts": [],
+ "receipt": {},
+ "created_by": "Grok AI",
+ "created_at": "2026-12-15T21:41:45Z",
+ "source_run": "20261215T213318Z",
+ "notes": "Full-time graduate engineer role at a civil and structural firm in Wollongong, for recent graduates or early-career engineers. Asks for a bachelor degree in civil or structural engineering (BSCE 2019 held). Pay sixty to eighty thousand. Two form questions have no standing answer. Office role outside Melbourne. Earlier application to the same employer was for a different role, Site Engineer, in July 2026.",
+ "advert_pay": "$60,000 – $80,000 per year",
+ "verify_before_submit": [
+  "Confirm the advert is still open and still a full-time Graduate Engineer role in Wollongong, Wollongong, Illawarra & South Coast NSW",
+  "Apply is SEEK's own; if it links out, mark linkout"
+ ]
+}
