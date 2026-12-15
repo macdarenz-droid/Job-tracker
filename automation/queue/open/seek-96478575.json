@@ -1,0 +1,69 @@
+{
+ "id": "seek-96478575",
+ "lane": "drafter",
+ "route": "SEEK",
+ "application_type": "ADVERTISED_VACANCY",
+ "company": "Leroy Palmer Consulting Engineers Pty Ltd",
+ "role": "Civil Engineering Draftsperson",
+ "location": "Toowoomba, Toowoomba & Darling Downs QLD",
+ "url": "https://www.seek.com.au/job/96478575",
+ "seek_id": "96478575",
+ "listed_at": "2026-12-15",
+ "closes_at": "2027-01-15",
+ "closes_source": "advert",
+ "fit": 85,
+ "sponsorship_signal": "",
+ "regional": true,
+ "resume_variant": "drafter",
+ "relocation_line": "I will relocate to Toowoomba for this role and can start three weeks after an offer.",
+ "cover_letter_text": "Hi Leroy Palmer team,\n\nMy name's Marc. I finished an Advanced Diploma of Civil Construction Design in February 2026, and I'd like to start my drafting career with a civil consultancy. I liked that your advert lists an Advanced Diploma as one of the qualifications you accept and offers mentoring from your engineers and designers.\n\nDuring the diploma I designed and documented earthworks, roads and stormwater drainage, and prepared and reviewed drawings in AutoCAD and Civil 3D to Australian Standards. Before that, on building sites in the Philippines, I reviewed drawings and checked the work on site against them.\n\nI will relocate to Toowoomba for this role and can start three weeks after an offer. I have a full Victorian driver's licence and full working rights in Australia (Subclass 485 visa). Happy to chat any time.\n\nKind regards,\nMarc Darenz Masarate\n",
+ "email": {
+  "to": "",
+  "subject": "",
+  "body": "",
+  "evidence_url": ""
+ },
+ "questions": [
+  {
+   "question": "Which of the following statements best describes your right to work in Australia?",
+   "options": [],
+   "answer": "Subclass 485 Temporary Graduate visa with full working rights until December 2027.",
+   "basis": "answers.right_to_work.free_text",
+   "status": "answered"
+  },
+  {
+   "question": "What's your expected annual base salary?",
+   "options": [],
+   "answer": "80000",
+   "basis": "answers.expected_salary.rule",
+   "status": "answered"
+  },
+  {
+   "question": "How many years' experience do you have as a civil drafter?",
+   "options": [],
+   "answer": "No paid drafting role. Prepared and reviewed drawings in AutoCAD and Civil 3D in the Advanced Diploma of Civil Construction Design (February 2024 to February 2026).",
+   "basis": "answers.years_of_experience.drafter, draftsperson, designer, CAD",
+   "status": "answered"
+  },
+  {
+   "question": "How much notice are you required to give your current employer?",
+   "options": [],
+   "answer": "3 weeks",
+   "basis": "answers.notice_period",
+   "status": "answered"
+  }
+ ],
+ "status": "ASK_OWNER",
+ "ask_owner": "Leroy Palmer Civil Engineering Draftsperson is an office drafting role in Toowoomba QLD, so it needs a move from Melbourne. OK to apply?",
+ "attempts": [],
+ "receipt": {},
+ "created_by": "Grok AI",
+ "created_at": "2026-12-15T21:41:03Z",
+ "source_run": "20261215T213318Z",
+ "notes": "Permanent full-time civil drafting role in a Toowoomba consultancy: earthworks, stormwater, roads, site infrastructure drawings in AutoCAD. Essential: Advanced Diploma or Diploma in civil drafting or related (Advanced Diploma held), AutoCAD, current licence. 12d desirable only. All form questions have standing answers. Office role outside Melbourne, so held for the relocation question. Advert closes 15 Jan 2027.",
+ "advert_pay": "$80,000 – $90,000 per year",
+ "verify_before_submit": [
+  "Confirm the advert is still open and still a full-time Civil Engineering Draftsperson role in Toowoomba, Toowoomba & Darling Downs QLD",
+  "Apply is SEEK's own; if it links out, mark linkout"
+ ]
+}
