@@ -1,0 +1,76 @@
+{
+ "id": "seek-96470830",
+ "lane": "drafter",
+ "route": "SEEK",
+ "application_type": "ADVERTISED_VACANCY",
+ "company": "Highview Partners (NSW) Pty Limited",
+ "role": "Draftsperson (Civil)",
+ "location": "Newcastle, Newcastle, Maitland & Hunter NSW",
+ "url": "https://www.seek.com.au/job/96470830",
+ "seek_id": "96470830",
+ "listed_at": "2026-12-14",
+ "closes_at": "2027-01-14",
+ "closes_source": "listing_expiry",
+ "fit": 88,
+ "sponsorship_signal": "",
+ "regional": true,
+ "resume_variant": "drafter",
+ "relocation_line": "I will relocate to Newcastle for this role and can start three weeks after an offer.",
+ "cover_letter_text": "Hi Highview Partners team,\n\nMy name's Marc. I finished an Advanced Diploma of Civil Construction Design in February 2026, and I'm looking for my first civil drafting role. Your advert says you welcome recently qualified draftspersons, which is why I wanted to apply.\n\nDuring the diploma I designed roads, subdivisions, stormwater drainage and earthworks, and prepared drawings in AutoCAD and Civil 3D to Australian Standards. Before that, on building sites in the Philippines, I reviewed drawings and checked the work on site against them.\n\nI will relocate to Newcastle for this role and can start three weeks after an offer. I have full working rights in Australia (Subclass 485 visa). Happy to chat any time.\n\nKind regards,\nMarc Darenz Masarate\n",
+ "email": {
+  "to": "",
+  "subject": "",
+  "body": "",
+  "evidence_url": ""
+ },
+ "questions": [
+  {
+   "question": "Which of the following statements best describes your right to work in Australia?",
+   "options": [],
+   "answer": "Subclass 485 Temporary Graduate visa with full working rights until December 2027.",
+   "basis": "answers.right_to_work.free_text",
+   "status": "answered"
+  },
+  {
+   "question": "How many years' experience do you have as a civil drafter?",
+   "options": [],
+   "answer": "No paid drafting role. Prepared and reviewed drawings in AutoCAD and Civil 3D in the Advanced Diploma of Civil Construction Design (February 2024 to February 2026).",
+   "basis": "answers.years_of_experience.drafter, draftsperson, designer, CAD",
+   "status": "answered"
+  },
+  {
+   "question": "How many years of experience do you have in the Civil Engineering Industry?",
+   "options": [],
+   "answer": "",
+   "basis": "answers.years_of_experience",
+   "status": "unanswered"
+  },
+  {
+   "question": "Do you have a current Australian driver's licence?",
+   "options": [],
+   "answer": "Yes",
+   "basis": "answers.drivers_licence",
+   "status": "answered"
+  },
+  {
+   "question": "How many years of Engineering Drafting experience do you have?",
+   "options": [],
+   "answer": "No paid drafting role. Academic only: AutoCAD, Civil 3D and Revit through the Advanced Diploma of Civil Construction Design.",
+   "basis": "answers.owner_answers",
+   "status": "answered"
+  }
+ ],
+ "status": "ASK_OWNER",
+ "ask_owner": "Highview Partners Draftsperson (Civil) in Newcastle NSW is an office drafting role that needs a move, OK to apply? Also, the form asks how many years of experience he has in the Civil Engineering Industry, and there is no standing answer for that.",
+ "attempts": [],
+ "receipt": {},
+ "created_by": "Grok AI",
+ "created_at": "2026-12-15T21:41:24Z",
+ "source_run": "20261215T213318Z",
+ "notes": "Full-time civil drafting role in a Hunter land development consultancy, welcomes recently qualified draftspersons. Essential: Certificate IV in engineering drafting or civil construction design or related, AutoCAD, Microsoft Office. Civil 3D desirable. One form question has no standing answer, and it is an office role outside Melbourne.",
+ "advert_pay": "$75,000 – $110,000 per year",
+ "verify_before_submit": [
+  "Confirm the advert is still open and still a full-time Draftsperson (Civil) role in Newcastle, Newcastle, Maitland & Hunter NSW",
+  "Apply is SEEK's own; if it links out, mark linkout"
+ ]
+}
