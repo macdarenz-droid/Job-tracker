@@ -135,6 +135,14 @@
  "source_run": "20261212T213417Z",
  "notes": "SEEK advertiser shown as Coho Resources; advert body names the employer QICR (NATA lab, Roma). Lane technician: calibration and testing, records, certificates, customer enquiries; previous calibration experience not essential, full training provided. Driver licence preferred only. No mandatory bar. Fit 85 (50 + 25 training provided + 10 duty overlap). Roma is regional QLD, relocation needed. All four SEEK questions answerable from facts.",
  "advert_pay": "$80,000–$85,000 + Superannuation",
+ "outcomes": [
+  {
+   "kind": "rejected",
+   "at": "2026-12-15",
+   "by": "Grok",
+   "note": "SEEK said the employer marked the application unlikely to progress"
+  }
+ ],
  "verify_before_submit": [
   "Confirm the SEEK advert is still open and still Calibration Laboratory Technician at QICR in Roma, full time permanent, with SEEK's own apply button",
   "Do not claim paid laboratory or calibration years",
