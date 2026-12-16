@@ -1,0 +1,40 @@
+{
+ "id": "spiire-project-engineer-civil-engineer-c73e8438",
+ "lane": "engineer",
+ "route": "EMPLOYER_PORTAL",
+ "application_type": "ADVERTISED_VACANCY",
+ "company": "Spiire",
+ "role": "Project Engineer/Civil Engineer",
+ "location": "Warrnambool VIC",
+ "url": "https://spiire.elmotalent.com.au/careers/spiire/job/view/805",
+ "seek_id": "",
+ "listed_at": "2026-11-05",
+ "closes_at": "2026-12-25",
+ "closes_source": "advert",
+ "fit": 65,
+ "sponsorship_signal": "",
+ "regional": true,
+ "resume_variant": "engineer",
+ "relocation_line": "I will relocate to Warrnambool for this role and can start three weeks after an offer.",
+ "cover_letter_text": "Hi Spiire team,\n\nMy name's Marc. I graduated with a Bachelor of Science in Civil Engineering in 2019 and finished an Advanced Diploma of Civil Construction Design in February 2026. Your Warrnambool role stood out because it moves between civil design and drafting and construction supervision on site, and it has an Engineering Officer pathway.\n\nDuring the diploma I designed and documented roads, earthworks and stormwater drainage, and prepared drawings in AutoCAD and Civil 3D. Before that, on building and subdivision sites in the Philippines, I carried out site inspections and quality checks, coordinated site crews and kept progress records.\n\nI will relocate to Warrnambool for this role and can start three weeks after an offer. I have full working rights in Australia (Subclass 485 visa). Happy to chat any time.\n\nKind regards,\nMarc Darenz Masarate\n",
+ "email": {
+  "to": "",
+  "subject": "",
+  "body": "",
+  "evidence_url": ""
+ },
+ "questions": [],
+ "status": "OPEN",
+ "ask_owner": "",
+ "attempts": [],
+ "receipt": {},
+ "created_by": "Grok",
+ "created_at": "2026-12-16T21:36:43Z",
+ "source_run": "20261216T212839Z",
+ "notes": "Permanent full-time Engineering Officer or Civil Engineer role based in Warrnambool, regional Victoria, mixing civil design, drafting, construction supervision and site inspections. Two years of experience is listed as ideal only, and an engineering degree is not essential for the Engineering Officer pathway. The board lists the location as Geelong, but the advert says based in Warrnambool with travel to Geelong. Found on Spiire's careers board because SEEK search returned a human-confirmation page. Portal form questions not yet seen.",
+ "advert_pay": "not stated",
+ "verify_before_submit": [
+  "Confirm the advert is still open and still the permanent full-time Project Engineer/Civil Engineer role based in Warrnambool",
+  "Apply is on Spiire's ELMO careers portal; an account is created only with the owner's own email address"
+ ]
+}
