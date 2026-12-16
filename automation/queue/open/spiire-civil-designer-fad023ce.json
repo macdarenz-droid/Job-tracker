@@ -1,0 +1,40 @@
+{
+ "id": "spiire-civil-designer-fad023ce",
+ "lane": "drafter",
+ "route": "EMPLOYER_PORTAL",
+ "application_type": "ADVERTISED_VACANCY",
+ "company": "Spiire",
+ "role": "Civil Designer",
+ "location": "Townsville QLD",
+ "url": "https://spiire.elmotalent.com.au/careers/spiire/job/view/807",
+ "seek_id": "",
+ "listed_at": "2026-11-12",
+ "closes_at": "2026-12-18",
+ "closes_source": "advert",
+ "fit": 75,
+ "sponsorship_signal": "",
+ "regional": true,
+ "resume_variant": "drafter",
+ "relocation_line": "I will relocate to Townsville for this role and can start three weeks after an offer.",
+ "cover_letter_text": "Hi Spiire team,\n\nMy name's Marc. I finished an Advanced Diploma of Civil Construction Design in February 2026, and I'd like to work as a civil designer. I liked that your Townsville role covers road, drainage, earthworks and servicing design for urban development, from concept through to detailed documentation.\n\nDuring the diploma I designed and documented road geometry, earthworks, pavements and stormwater drainage, and prepared drawings in AutoCAD and Civil 3D using Austroads guides and Australian Standards. Before that, on building sites in the Philippines, I reviewed drawings and kept site reports.\n\nI will relocate to Townsville for this role and can start three weeks after an offer. I have full working rights in Australia (Subclass 485 visa). Happy to chat any time.\n\nKind regards,\nMarc Darenz Masarate\n",
+ "email": {
+  "to": "",
+  "subject": "",
+  "body": "",
+  "evidence_url": ""
+ },
+ "questions": [],
+ "status": "ASK_OWNER",
+ "ask_owner": "Spiire Civil Designer in Townsville QLD is an office design role that needs a move from Melbourne. OK to apply?",
+ "attempts": [],
+ "receipt": {},
+ "created_by": "Grok",
+ "created_at": "2026-12-16T21:37:01Z",
+ "source_run": "20261216T212839Z",
+ "notes": "Permanent full-time civil designer role in Spiire's Townsville team: urban development roads, drainage, earthworks and servicing. Asks for an established designer with relevant experience, but states no minimum years; an associate degree is preferred, not mandatory. AutoCAD needed, 12d highly regarded. Office role outside Melbourne, so held for the relocation question. Advert closes 18 Dec 2026. Found on Spiire's careers board because SEEK search returned a human-confirmation page.",
+ "advert_pay": "not stated",
+ "verify_before_submit": [
+  "Confirm the advert is still open and still the permanent full-time Civil Designer role in Townsville",
+  "Apply is on Spiire's ELMO careers portal; an account is created only with the owner's own email address"
+ ]
+}
