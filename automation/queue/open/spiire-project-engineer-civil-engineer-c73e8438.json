@@ -24,14 +24,21 @@
   "evidence_url": ""
  },
  "questions": [],
- "status": "OPEN",
- "ask_owner": "",
+ "status": "ASK_OWNER",
+ "ask_owner": "Spiire careers portal needs a sign in: the email already has a Spiire account and the password is not known. Owner to sign in or approve a password reset",
  "attempts": [
   {
    "at": "2026-12-16T21:38:10Z",
    "by": "Grok",
    "result": "started",
    "note": "",
+   "run": "20261216T212839Z"
+  },
+  {
+   "at": "2026-12-16T21:42:34Z",
+   "by": "Grok",
+   "result": "asked_owner",
+   "note": "Spiire careers portal needs a sign in: the email already has a Spiire account and the password is not known. Owner to sign in or approve a password reset",
    "run": "20261216T212839Z"
   }
  ],
