@@ -1,0 +1,41 @@
+{
+ "id": "monford-group-junior-engineering-technician-civil-820c8ebe",
+ "lane": "technician",
+ "route": "EMPLOYER_PORTAL",
+ "application_type": "ADVERTISED_VACANCY",
+ "company": "Monford Group",
+ "role": "Junior Engineering Technician (Civil)",
+ "location": "Perth WA",
+ "url": "https://www.livehire.com/careers/monford/job/YRR3Q/G2EGWJTP7C/junior-engineering-technician-civil",
+ "seek_id": "",
+ "listed_at": "2026-11-18",
+ "closes_at": "",
+ "closes_source": "none",
+ "fit": 90,
+ "sponsorship_signal": "",
+ "regional": true,
+ "resume_variant": "technician",
+ "relocation_line": "I will relocate to Perth for this role and can start three weeks after an offer.",
+ "cover_letter_text": "Hi,\n\nMy name's Marc. I finished an Advanced Diploma of Civil Construction Design in February 2026, and I'd like to work as a junior civil engineering technician. Your Perth role supports design and site teams on roads, drainage and earthworks, and includes inspections and site records.\n\nDuring the diploma I designed and documented road geometry, earthworks and stormwater drainage in AutoCAD and Civil 3D. On site in the Philippines I did inspections and quality checks, tracked materials and wrote progress reports.\n\nI will relocate to Perth for this role and can start three weeks after an offer. I have a Victorian driver's licence, a White Card and full working rights in Australia (Subclass 485 visa). Happy to chat any time.\n\nKind regards,\nMarc Darenz Masarate\n",
+ "email": {
+  "to": "",
+  "subject": "",
+  "body": "",
+  "evidence_url": ""
+ },
+ "questions": [],
+ "status": "OPEN",
+ "ask_owner": "",
+ "attempts": [],
+ "receipt": {},
+ "created_by": "Grok",
+ "created_at": "2026-12-17T21:38:07Z",
+ "source_run": "20261217T213106Z",
+ "notes": "Full-time junior civil engineering technician in Perth. Asks for a degree, advanced diploma or diploma, which Marc has, and 1-2 years in a similar role, which is not a stated minimum of two or more years. Duties are design support, inspections, testing coordination and site records. Published 18 Nov 2026 and the page was still readable on 18 Dec 2026. Fit 90 (50 + 25 junior + 15 duty).",
+ "advert_pay": "AU$80K per annum",
+ "verify_before_submit": [
+  "Confirm the advert is still open and still the full-time Junior Engineering Technician (Civil) role in Perth",
+  "Apply is on Monford's LiveHire careers page",
+  "Do not claim 1-2 years of paid civil technician experience"
+ ]
+}
