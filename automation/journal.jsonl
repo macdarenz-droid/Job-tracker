@@ -554,3 +554,4 @@
 {"run_id": "20261217T013404Z", "at": "2026-12-17T01:36:02.000Z", "stage": "end", "queue_open": 2, "applied": 0, "emails_sent": 0, "seek_submitted": 0, "portal_submitted": 0, "expired_unsubmitted": 0, "replies": 0, "interviews": 0, "new_adverts_screened": 0, "queued": 0, "rejected": 0, "ask_owner": 18, "nothing_new": true, "note": "midday session, nothing ready, Dot paused, no discovery at midday"}
 {"run_id": "20261217T063423Z", "at": "2026-12-17T06:34:23.000Z", "stage": "start"}
 {"run_id": "20261217T063423Z", "at": "2026-12-17T06:35:50.000Z", "stage": "end", "queue_open": 2, "applied": 0, "emails_sent": 0, "seek_submitted": 0, "portal_submitted": 0, "expired_unsubmitted": 0, "replies": 0, "interviews": 0, "new_adverts_screened": 0, "queued": 0, "rejected": 0, "ask_owner": 18, "nothing_new": true, "note": "evening session, nothing ready, Dot paused, daily report sent"}
+{"run_id": "20261217T213106Z", "at": "2026-12-17T21:31:06.000Z", "stage": "start"}
