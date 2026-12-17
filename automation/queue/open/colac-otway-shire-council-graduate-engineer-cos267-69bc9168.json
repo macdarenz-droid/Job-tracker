@@ -24,9 +24,17 @@
   "evidence_url": ""
  },
  "questions": [],
- "status": "OPEN",
- "ask_owner": "",
- "attempts": [],
+ "status": "ASK_OWNER",
+ "ask_owner": "This council advert asks for a letter addressing the key selection criteria, which is not in the pack yet. Should I draft one for you to review, or skip this role?",
+ "attempts": [
+  {
+   "at": "2026-12-17T21:44:24Z",
+   "by": "Grok",
+   "result": "asked_owner",
+   "note": "This council advert asks for a letter addressing the key selection criteria, which is not in the pack yet. Should I draft one for you to review, or skip this role?",
+   "run": "20261217T213106Z"
+  }
+ ],
  "receipt": {},
  "created_by": "Grok",
  "created_at": "2026-12-17T21:38:07Z",
