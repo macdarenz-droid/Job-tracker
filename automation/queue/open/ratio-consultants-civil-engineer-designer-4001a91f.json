@@ -23,9 +23,40 @@
   "body": "",
   "evidence_url": ""
  },
- "questions": [],
- "status": "OPEN",
- "ask_owner": "",
+ "questions": [
+  {
+   "question": "Have you completed the following level of education: Bachelor's Degree?",
+   "options": [
+    "Yes",
+    "No"
+   ],
+   "answer": "",
+   "basis": "",
+   "status": "unanswered"
+  },
+  {
+   "question": "Are you legally authorized to work in Australia?",
+   "options": [
+    "Yes",
+    "No"
+   ],
+   "answer": "",
+   "basis": "answers.right_to_work.choose",
+   "status": "unanswered"
+  },
+  {
+   "question": "Will you now or in the future require sponsorship for employment visa status?",
+   "options": [
+    "Yes",
+    "No"
+   ],
+   "answer": "Yes",
+   "basis": "answers.future_visa_sponsorship",
+   "status": "answered"
+  }
+ ],
+ "status": "ASK_OWNER",
+ "ask_owner": "No standing answer for 2 form questions: Have you completed the following level of education: Bachelor's Degree? (options: Yes / No) | Are you legally authorized to work in Australia? (options: Yes / No)",
  "attempts": [
   {
    "at": "2026-12-18T21:52:29Z",
@@ -33,6 +64,12 @@
    "result": "started",
    "note": "",
    "run": "20261218T214108Z"
+  },
+  {
+   "at": "2026-12-18T21:55:28Z",
+   "by": "Grok",
+   "result": "asked_owner",
+   "note": "form question with no standing answer: Have you completed the following level of education: Bachelor's Degree?"
   }
  ],
  "receipt": {},
