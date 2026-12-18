@@ -24,14 +24,21 @@
   "evidence_url": ""
  },
  "questions": [],
- "status": "OPEN",
- "ask_owner": "",
+ "status": "ASK_OWNER",
+ "ask_owner": "Unyte careers site already has an account for this email and the password is not known. Owner to sign in or approve a password reset",
  "attempts": [
   {
    "at": "2026-12-18T21:55:40Z",
    "by": "Grok",
    "result": "started",
    "note": "",
+   "run": "20261218T214108Z"
+  },
+  {
+   "at": "2026-12-18T21:59:37Z",
+   "by": "Grok",
+   "result": "asked_owner",
+   "note": "Unyte careers site already has an account for this email and the password is not known. Owner to sign in or approve a password reset",
    "run": "20261218T214108Z"
   }
  ],
