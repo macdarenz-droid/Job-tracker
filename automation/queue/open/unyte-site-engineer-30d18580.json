@@ -1,0 +1,41 @@
+{
+ "id": "unyte-site-engineer-30d18580",
+ "lane": "engineer",
+ "route": "EMPLOYER_PORTAL",
+ "application_type": "ADVERTISED_VACANCY",
+ "company": "Unyte",
+ "role": "Site Engineer",
+ "location": "South Melbourne, Melbourne VIC (regional project sites)",
+ "url": "https://careers.symal.com.au/UNYTE/job/Site-Engineer/1168-en_GB",
+ "seek_id": "",
+ "listed_at": "2026-12-14",
+ "closes_at": "",
+ "closes_source": "none",
+ "fit": 70,
+ "sponsorship_signal": "",
+ "regional": false,
+ "resume_variant": "engineer",
+ "relocation_line": "",
+ "cover_letter_text": "Hi,\n\nMy name's Marc. I finished a Bachelor of Science in Civil Engineering, and in February 2026 I completed an Advanced Diploma of Civil Construction Design. I'd like to build my site engineering career with you. The role is hands-on and based on regional civil projects, and I'm happy to work across project sites.\n\nOn site in the Philippines I carried out inspections, safety checks and quality monitoring, coordinated crews each day and kept progress reports. During the diploma I designed road geometry, earthworks and stormwater drainage in AutoCAD and Civil 3D.\n\nI have a Victorian driver's licence, a White Card and full working rights in Australia (Subclass 485 visa). Happy to chat any time.\n\nKind regards,\nMarc Darenz Masarate\n",
+ "email": {
+  "to": "",
+  "subject": "",
+  "body": "",
+  "evidence_url": ""
+ },
+ "questions": [],
+ "status": "OPEN",
+ "ask_owner": "",
+ "attempts": [],
+ "receipt": {},
+ "created_by": "Grok",
+ "created_at": "2026-12-18T21:51:25Z",
+ "source_run": "20261218T214108Z",
+ "notes": "Full-time site engineer with Unyte (Symal group), Melbourne based and working across regional project sites. Asks for a bachelor's degree in civil engineering or similar, which Marc has (BSCE), and 1-4 years in civil construction or relevant practical exposure, which is not a stated minimum of two or more years. Duties: site records, quality assurance and ITPs, coordinating plant and subcontractors, safety inspections. LinkedIn listing posted about 15 Dec 2026; careers page still live on 19 Dec 2026. Fit 70 (50 + 10 early career + 10 duty).",
+ "advert_pay": "not stated",
+ "verify_before_submit": [
+  "Confirm the Unyte careers advert is still open and still the full-time Site Engineer role",
+  "Apply is on the Symal/Unyte SuccessFactors careers site; an account uses Marc's own email only",
+  "Do not claim 1-4 years of paid civil construction experience"
+ ]
+}
