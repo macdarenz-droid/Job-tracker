@@ -24,9 +24,16 @@
   "evidence_url": ""
  },
  "questions": [],
- "status": "ASK_OWNER",
- "ask_owner": "Spiire Civil Designer in Townsville QLD is an office design role that needs a move from Melbourne. OK to apply?",
- "attempts": [],
+ "status": "EXPIRED",
+ "ask_owner": "",
+ "attempts": [
+  {
+   "at": "2026-12-18T21:41:22Z",
+   "by": "queue.py expire",
+   "result": "expired",
+   "note": "closed 2026-12-18 (advert), never submitted"
+  }
+ ],
  "receipt": {},
  "created_by": "Grok",
  "created_at": "2026-12-16T21:37:01Z",
