@@ -1,0 +1,42 @@
+{
+ "id": "ratio-consultants-civil-engineer-designer-4001a91f",
+ "lane": "drafter",
+ "route": "EMPLOYER_PORTAL",
+ "application_type": "ADVERTISED_VACANCY",
+ "company": "Ratio Consultants",
+ "role": "Civil Engineer/Designer",
+ "location": "Cremorne, Melbourne VIC",
+ "url": "https://www.linkedin.com/jobs/view/4500958015/",
+ "seek_id": "",
+ "listed_at": "2026-12-14",
+ "closes_at": "",
+ "closes_source": "none",
+ "fit": 85,
+ "sponsorship_signal": "",
+ "regional": false,
+ "resume_variant": "drafter",
+ "relocation_line": "",
+ "cover_letter_text": "Hi,\n\nMy name's Marc. I finished an Advanced Diploma of Civil Construction Design in February 2026, and I'd like to start out as a civil design drafter. Your advert says you're looking for a civil design drafter or graduate engineer to join the new civil team, so I wanted to apply.\n\nDuring the diploma I designed and documented road geometry, stormwater drainage and earthworks in AutoCAD and Civil 3D, and prepared drawings to Australian Standards. Before that, on building sites in the Philippines, I reviewed drawings and checked the work against them.\n\nI have a Victorian driver's licence and full working rights in Australia (Subclass 485 visa). Happy to chat any time.\n\nKind regards,\nMarc Darenz Masarate\n",
+ "email": {
+  "to": "",
+  "subject": "",
+  "body": "",
+  "evidence_url": ""
+ },
+ "questions": [],
+ "status": "OPEN",
+ "ask_owner": "",
+ "attempts": [],
+ "receipt": {},
+ "created_by": "Grok",
+ "created_at": "2026-12-18T21:51:16Z",
+ "source_run": "20261218T214108Z",
+ "notes": "Full-time civil design drafter / designer / graduate engineer role in Melbourne (North Melbourne and Cremorne offices), within daily travel of Melton. Advert invites graduate engineers and asks for a diploma, advanced diploma or bachelor's degree, which Marc has. 'Up to 3-years of professional experience' is not a minimum. Duties: civil design and as-built documentation in AutoCAD, road and footpath renewals, drainage, site inspections. Posted on LinkedIn about 14 Dec 2026 and still open on 19 Dec 2026. Fit 85 (50 + 20 entry level + 15 duty).",
+ "advert_pay": "not stated",
+ "verify_before_submit": [
+  "Confirm the LinkedIn advert is still open and still the full-time Civil Engineer/Designer role at Ratio Consultants in Cremorne",
+  "The apply button is LinkedIn's own apply, so a LinkedIn sign-in is needed; if LinkedIn asks for a login Marc has not set up, stop and mark ask",
+  "Ratio's own careers page lists no vacancy, so do not send an email to the careers contact address instead",
+  "Do not claim paid civil design experience"
+ ]
+}
