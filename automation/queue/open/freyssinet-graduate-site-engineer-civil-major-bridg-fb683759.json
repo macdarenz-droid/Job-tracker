@@ -1,0 +1,42 @@
+{
+ "id": "freyssinet-graduate-site-engineer-civil-major-bridg-fb683759",
+ "lane": "engineer",
+ "route": "EMPLOYER_PORTAL",
+ "application_type": "ADVERTISED_VACANCY",
+ "company": "Freyssinet",
+ "role": "Graduate / Site Engineer - Civil (Major Bridges & Structures)",
+ "location": "Sydney NSW",
+ "url": "https://careers.freyssinet.com.au/jobs/8385096-graduate-site-engineer-civil-major-bridges-structures",
+ "seek_id": "",
+ "listed_at": "2026-12-18",
+ "closes_at": "",
+ "closes_source": "none",
+ "fit": 90,
+ "sponsorship_signal": "",
+ "regional": false,
+ "resume_variant": "engineer",
+ "relocation_line": "I will relocate to Sydney for this role and can start three weeks after an offer.",
+ "cover_letter_text": "Hi,\n\nMy name's Marc. I finished a Bachelor of Science in Civil Engineering, and in February 2026 I completed an Advanced Diploma of Civil Construction Design. I'd like to start as a graduate site engineer, and your Sydney civil team works on bridge construction and structural rehabilitation, which is the site work I want to learn.\n\nOn site in the Philippines I carried out inspections, safety checks and quality monitoring, coordinated crews each day and kept progress reports. During the diploma I designed roads, earthworks and drainage, and I reviewed drawings against the work on site.\n\nI'd move to Sydney and can start three weeks after an offer. I have full working rights in Australia (Subclass 485 visa). Happy to chat any time.\n\nKind regards,\nMarc Darenz Masarate\n",
+ "email": {
+  "to": "",
+  "subject": "",
+  "body": "",
+  "evidence_url": ""
+ },
+ "questions": [],
+ "status": "OPEN",
+ "ask_owner": "",
+ "attempts": [],
+ "receipt": {},
+ "created_by": "Grok",
+ "created_at": "2026-12-19T21:36:32Z",
+ "source_run": "20261219T213029Z",
+ "notes": "Full-time graduate or early-career site engineer, Sydney, site based on major bridge and structural projects. Welcomes graduates and asks for 0-5 years. Bachelor of Civil Engineering completed or nearing completion: Marc holds a BSCE (2019), not a named Australian degree. Right to work in Australia required, which he has. Duties: site coordination, inspections, quality and safety, documentation. LinkedIn listing about 18 Dec 2026; careers openings page still lists the role on 20 Dec 2026. Fit 90 (50 + 25 entry/graduate + 15 duty overlap). sponsorship_signal empty.",
+ "advert_pay": "not stated",
+ "verify_before_submit": [
+  "Confirm the Freyssinet careers advert is still open and still the full-time Graduate / Site Engineer role in Sydney",
+  "Apply on the Freyssinet careers page; an account uses Marc's own email only",
+  "The advert asks for a cover letter; paste the prepared letter",
+  "Do not claim bridge, post-tensioning or paid Australian site experience"
+ ]
+}

@@ -1,0 +1,194 @@
+{
+ "run_at": "2026-12-19T21:31:16.000Z",
+ "daterange_days": 3,
+ "keyword_sets": [
+  "civil drafter",
+  "civil draftsperson",
+  "civil designer",
+  "junior drafter",
+  "trainee drafter",
+  "cadet drafter",
+  "civil 3d",
+  "road designer",
+  "drainage designer",
+  "land development designer",
+  "structural drafter",
+  "cad technician civil",
+  "drafter infrastructure",
+  "materials testing technician",
+  "construction materials testing",
+  "laboratory technician civil",
+  "soil technician",
+  "geotechnical technician",
+  "concrete tester",
+  "civil technician",
+  "civil engineering technician",
+  "engineering technical officer",
+  "graduate civil engineer",
+  "junior civil engineer",
+  "graduate site engineer",
+  "junior site engineer",
+  "junior project engineer",
+  "cadet civil",
+  "trainee civil",
+  "engineering cadet"
+ ],
+ "listings_seen": 0,
+ "prefilter_passed": 0,
+ "details_fetched": 0,
+ "not_detailed": [],
+ "search_log": [
+  {
+   "keywords": "civil drafter",
+   "page": 1,
+   "error": "SEEK search failed (403) for 'civil drafter': {'_raw': '<!DOCTYPE html>\\n<!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]-->\\n<!--[if IE 7]>    <html class=\"no-js ie7 oldie\" lan"
+  },
+  {
+   "keywords": "civil draftsperson",
+   "page": 1,
+   "error": "SEEK search failed (403) for 'civil draftsperson': {'_raw': '<!DOCTYPE html>\\n<!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]-->\\n<!--[if IE 7]>    <html class=\"no-js ie7 oldie"
+  },
+  {
+   "keywords": "civil designer",
+   "page": 1,
+   "error": "SEEK search failed (403) for 'civil designer': {'_raw': '<!DOCTYPE html>\\n<!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]-->\\n<!--[if IE 7]>    <html class=\"no-js ie7 oldie\" la"
+  },
+  {
+   "keywords": "junior drafter",
+   "page": 1,
+   "error": "SEEK search failed (403) for 'junior drafter': {'_raw': '<!DOCTYPE html>\\n<!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]-->\\n<!--[if IE 7]>    <html class=\"no-js ie7 oldie\" la"
+  },
+  {
+   "keywords": "trainee drafter",
+   "page": 1,
+   "error": "SEEK search failed (403) for 'trainee drafter': {'_raw': '<!DOCTYPE html>\\n<!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]-->\\n<!--[if IE 7]>    <html class=\"no-js ie7 oldie\" l"
+  },
+  {
+   "keywords": "cadet drafter",
+   "page": 1,
+   "error": "SEEK search failed (403) for 'cadet drafter': {'_raw': '<!DOCTYPE html>\\n<!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]-->\\n<!--[if IE 7]>    <html class=\"no-js ie7 oldie\" lan"
+  },
+  {
+   "keywords": "civil 3d",
+   "page": 1,
+   "error": "SEEK search failed (403) for 'civil 3d': {'_raw': '<!DOCTYPE html>\\n<!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]-->\\n<!--[if IE 7]>    <html class=\"no-js ie7 oldie\" lang=\"en"
+  },
+  {
+   "keywords": "road designer",
+   "page": 1,
+   "error": "SEEK search failed (403) for 'road designer': {'_raw': '<!DOCTYPE html>\\n<!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]-->\\n<!--[if IE 7]>    <html class=\"no-js ie7 oldie\" lan"
+  },
+  {
+   "keywords": "drainage designer",
+   "page": 1,
+   "error": "SEEK search failed (403) for 'drainage designer': {'_raw': '<!DOCTYPE html>\\n<!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]-->\\n<!--[if IE 7]>    <html class=\"no-js ie7 oldie\""
+  },
+  {
+   "keywords": "land development designer",
+   "page": 1,
+   "error": "SEEK search failed (403) for 'land development designer': {'_raw': '<!DOCTYPE html>\\n<!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]-->\\n<!--[if IE 7]>    <html class=\"no-js ie"
+  },
+  {
+   "keywords": "structural drafter",
+   "page": 1,
+   "error": "SEEK search failed (403) for 'structural drafter': {'_raw': '<!DOCTYPE html>\\n<!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]-->\\n<!--[if IE 7]>    <html class=\"no-js ie7 oldie"
+  },
+  {
+   "keywords": "cad technician civil",
+   "page": 1,
+   "error": "SEEK search failed (403) for 'cad technician civil': {'_raw': '<!DOCTYPE html>\\n<!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]-->\\n<!--[if IE 7]>    <html class=\"no-js ie7 old"
+  },
+  {
+   "keywords": "drafter infrastructure",
+   "page": 1,
+   "error": "SEEK search failed (403) for 'drafter infrastructure': {'_raw': '<!DOCTYPE html>\\n<!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]-->\\n<!--[if IE 7]>    <html class=\"no-js ie7 o"
+  },
+  {
+   "keywords": "materials testing technician",
+   "page": 1,
+   "error": "SEEK search failed (403) for 'materials testing technician': {'_raw': '<!DOCTYPE html>\\n<!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]-->\\n<!--[if IE 7]>    <html class=\"no-js"
+  },
+  {
+   "keywords": "construction materials testing",
+   "page": 1,
+   "error": "SEEK search failed (403) for 'construction materials testing': {'_raw': '<!DOCTYPE html>\\n<!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]-->\\n<!--[if IE 7]>    <html class=\"no-"
+  },
+  {
+   "keywords": "laboratory technician civil",
+   "page": 1,
+   "error": "SEEK search failed (403) for 'laboratory technician civil': {'_raw': '<!DOCTYPE html>\\n<!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]-->\\n<!--[if IE 7]>    <html class=\"no-js "
+  },
+  {
+   "keywords": "soil technician",
+   "page": 1,
+   "error": "SEEK search failed (403) for 'soil technician': {'_raw': '<!DOCTYPE html>\\n<!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]-->\\n<!--[if IE 7]>    <html class=\"no-js ie7 oldie\" l"
+  },
+  {
+   "keywords": "geotechnical technician",
+   "page": 1,
+   "error": "SEEK search failed (403) for 'geotechnical technician': {'_raw': '<!DOCTYPE html>\\n<!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]-->\\n<!--[if IE 7]>    <html class=\"no-js ie7 "
+  },
+  {
+   "keywords": "concrete tester",
+   "page": 1,
+   "error": "SEEK search failed (403) for 'concrete tester': {'_raw': '<!DOCTYPE html>\\n<!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]-->\\n<!--[if IE 7]>    <html class=\"no-js ie7 oldie\" l"
+  },
+  {
+   "keywords": "civil technician",
+   "page": 1,
+   "error": "SEEK search failed (403) for 'civil technician': {'_raw': '<!DOCTYPE html>\\n<!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]-->\\n<!--[if IE 7]>    <html class=\"no-js ie7 oldie\" "
+  },
+  {
+   "keywords": "civil engineering technician",
+   "page": 1,
+   "error": "SEEK search failed (403) for 'civil engineering technician': {'_raw': '<!DOCTYPE html>\\n<!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]-->\\n<!--[if IE 7]>    <html class=\"no-js"
+  },
+  {
+   "keywords": "engineering technical officer",
+   "page": 1,
+   "error": "SEEK search failed (403) for 'engineering technical officer': {'_raw': '<!DOCTYPE html>\\n<!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]-->\\n<!--[if IE 7]>    <html class=\"no-j"
+  },
+  {
+   "keywords": "graduate civil engineer",
+   "page": 1,
+   "error": "SEEK search failed (403) for 'graduate civil engineer': {'_raw': '<!DOCTYPE html>\\n<!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]-->\\n<!--[if IE 7]>    <html class=\"no-js ie7 "
+  },
+  {
+   "keywords": "junior civil engineer",
+   "page": 1,
+   "error": "SEEK search failed (403) for 'junior civil engineer': {'_raw': '<!DOCTYPE html>\\n<!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]-->\\n<!--[if IE 7]>    <html class=\"no-js ie7 ol"
+  },
+  {
+   "keywords": "graduate site engineer",
+   "page": 1,
+   "error": "SEEK search failed (403) for 'graduate site engineer': {'_raw': '<!DOCTYPE html>\\n<!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]-->\\n<!--[if IE 7]>    <html class=\"no-js ie7 o"
+  },
+  {
+   "keywords": "junior site engineer",
+   "page": 1,
+   "error": "SEEK search failed (403) for 'junior site engineer': {'_raw': '<!DOCTYPE html>\\n<!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]-->\\n<!--[if IE 7]>    <html class=\"no-js ie7 old"
+  },
+  {
+   "keywords": "junior project engineer",
+   "page": 1,
+   "error": "SEEK search failed (403) for 'junior project engineer': {'_raw': '<!DOCTYPE html>\\n<!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]-->\\n<!--[if IE 7]>    <html class=\"no-js ie7 "
+  },
+  {
+   "keywords": "cadet civil",
+   "page": 1,
+   "error": "SEEK search failed (403) for 'cadet civil': {'_raw': '<!DOCTYPE html>\\n<!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]-->\\n<!--[if IE 7]>    <html class=\"no-js ie7 oldie\" lang="
+  },
+  {
+   "keywords": "trainee civil",
+   "page": 1,
+   "error": "SEEK search failed (403) for 'trainee civil': {'_raw': '<!DOCTYPE html>\\n<!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]-->\\n<!--[if IE 7]>    <html class=\"no-js ie7 oldie\" lan"
+  },
+  {
+   "keywords": "engineering cadet",
+   "page": 1,
+   "error": "SEEK search failed (403) for 'engineering cadet': {'_raw': '<!DOCTYPE html>\\n<!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]-->\\n<!--[if IE 7]>    <html class=\"no-js ie7 oldie\""
+  }
+ ],
+ "candidates": [],
+ "rejected_titles": []
+}
